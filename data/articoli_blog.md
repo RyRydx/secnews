@@ -2,6 +2,30 @@
 
 ## Ultimi 7 giorni
 
+- **pCloud Password Manager colpito da un attacco informatico che coinvolge l'esposizione di indirizzi e-mail e tentativi di accesso**  
+  Fonte: The Hacker News, 28 Nov 2026, 08:08:11 UTC  
+  [Leggi](<https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html>)
+
+- **Blog sui calamari del venerdì: calamari giganti a Terranova**  
+  Fonte: Schneier on Security, 27 Nov 2026, 22:01:25 UTC  
+  [Leggi](<https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html>)
+
+- **pCloud conferma l'hacking del gestore password dopo avvisi di accesso sospetti**  
+  Fonte: BleepingComputer, 27 Nov 2026, 19:26:04 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/>)
+
+- **Una nuova violazione dei dati di Boston Scientific espone informazioni personali e mediche**  
+  Fonte: BleepingComputer, 27 Nov 2026, 18:57:42 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/>)
+
+- **Cacti zero-day senza patch con PoC pubblico fornisce l'esecuzione del codice in modalità remota**  
+  Fonte: BleepingComputer, 27 Nov 2026, 17:06:13 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/>)
+
+- **Presunti hacker legati al Vietnam prendono di mira il sud-est asiatico nella campagna di spionaggio nel Mar Cinese Meridionale**  
+  Fonte: The Hacker News, 27 Nov 2026, 16:36:11 UTC  
+  [Leggi](<https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html>)
+
 - **Secondo quanto riferito, la piattaforma cloud dell'aeronautica americana è stata violata nell'ultima violazione federale**  
   Fonte: BleepingComputer, 27 Nov 2026, 15:09:40 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/>)
@@ -86,10 +110,6 @@
   Fonte: The Hacker News, 26 Nov 2026, 15:13:41 UTC  
   [Leggi](<https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html>)
 
-- **Il malware SYS010 abusa della gestione del browser per spiare Gmail, Outlook**  
-  Fonte: BleepingComputer, 26 Nov 2026, 11:50:17 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/sys010-malware-abuses-browser-management-to-spy-on-gmail-outlook/>)
-
 - **I più ricercati: i kit e le tecniche di phishing per superare i controlli di sicurezza**  
   Fonte: The Hacker News, 26 Nov 2026, 10:57:55 UTC  
   [Leggi](<https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html>)
@@ -114,14 +134,6 @@
   Fonte: Graham Cluley, 26 Nov 2026, 00:10:12 UTC  
   [Leggi](<https://grahamcluley.com/smashing-security-podcast-494/>)
 
-- **Palo Alto Networks avverte della falla Fragnesia sfruttata negli attacchi PAN-OS**  
-  Fonte: BleepingComputer, 25 Nov 2026, 22:05:09 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-fragnesia-flaw-exploited-in-pan-os-attacks/>)
-
-- **1Password dei dati dei clienti rubati dopo la violazione dell'account GitHub di un dipendente**  
-  Fonte: BleepingComputer, 25 Nov 2026, 21:33:33 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/>)
-
 - **Gli hacker sfruttano due difetti del GeoServer mentre i ricercatori avvertono delle catene RCE non autenticate**  
   Fonte: The Hacker News, 25 Nov 2026, 12:48:54 UTC  
   [Leggi](<https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html>)
@@ -138,11 +150,11 @@
   Fonte: The Hacker News, 25 Nov 2026, 11:51:48 UTC  
   [Leggi](<https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html>)
 
-- **Drupal Fail2Install Dettagli sugli exploit emergono mentre un difetto critico di RCE affronta lo sfruttamento attivo**  
+- **Drupal Fail2Install Dettagli sugli exploit emergono mentre il difetto critico di RCE affronta lo sfruttamento attivo**  
   Fonte: The Hacker News, 25 Nov 2026, 11:23:26 UTC  
   [Leggi](<https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html>)
 
-- **All'ex dipendente di OpenAI accusato di aver intercettato gli uffici della società è stata concessa una cauzione di 1 milione di dollari**  
+- **All'ex dipendente di OpenAI accusato di aver disturbato gli uffici della società è stata concessa una cauzione di 1 milione di dollari**  
   Fonte: The Hacker News, 25 Nov 2026, 10:43:07 UTC  
   [Leggi](<https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html>)
 
@@ -262,53 +274,5 @@
   Fonte: The Hacker News, 22 Nov 2026, 05:03:41 UTC  
   [Leggi](<https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html>)
 
-- **Un'unica pagina Web dannosa consente ai ricercatori di prendere il controllo di Meta Muse e accedere alle chat private**  
-  Fonte: The Hacker News, 21 Nov 2026, 11:53:07 UTC  
-  [Leggi](<https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html>)
 
-- **GnuPG avverte che un difetto critico di GPGME potrebbe esporre i dati dell'app tramite chiavi OpenPGP dannose**  
-  Fonte: The Hacker News, 21 Nov 2026, 11:05:53 UTC  
-  [Leggi](<https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html>)
-
-- **Gli agenti IA degli aggressori hanno trovato uno Zero-Day nel software di imaging medico e hanno ottenuto l'accesso root**  
-  Fonte: The Hacker News, 21 Nov 2026, 11:03:17 UTC  
-  [Leggi](<https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html>)
-
-- **Signal impedisce agli agenti AI di leggere le chat private tramite screenshot su Android e iOS**  
-  Fonte: The Hacker News, 21 Nov 2026, 08:49:20 UTC  
-  [Leggi](<https://thehackernews.com/2026/11/signal-blocks-ai-agents-from-reading.html>)
-
-- **Gli hacker sfruttano i difetti critici di VMware, Cisco e Apache mentre emergono attacchi di spionaggio**  
-  Fonte: The Hacker News, 21 Nov 2026, 08:49:13 UTC  
-  [Leggi](<https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html>)
-
-- **CTO di "RansomwareHelp" accusato di frode telematica**  
-  Fonte: Krebs on Security, 21 Nov 2026, 00:36:39 UTC  
-  [Leggi](<https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/>)
-
-- **Blog sui calamari del venerdì: il calamaro più grande mai filmato**  
-  Fonte: Schneier on Security, 20 Nov 2026, 22:04:12 UTC  
-  [Leggi](<https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-the-largest-squid-ever-filmed.html>)
-
-- **Come Cloudflare WAF protegge da ruby2shell (CVE-2026-132825)**  
-  Fonte: Cloudflare Blog - Security, 20 Nov 2026, 20:24:38 UTC  
-  [Leggi](<https://blog.cloudflare.com/ruby2shell-waf-protection/>)
-
-- **In che modo Cloudflare WAF aiuta a proteggersi da phpAfterShell e altri difetti critici di PHP**  
-  Fonte: Cloudflare Blog - Security, 20 Nov 2026, 20:00:45 UTC  
-  [Leggi](<https://blog.cloudflare.com/phpaftershell-waf-protection/>)
-
-- **n0n una banda di estortori fa trapelare i dati dei clienti di JPMorgan Chase, Visa e Mastercard**  
-  Fonte: Graham Cluley, 20 Nov 2026, 18:57:38 UTC  
-  [Leggi](<https://www.bitdefender.com/en-us/blog/hotforsecurity/n0n-extortion-leaks-data-jpmorgan-chase-visa-mastercard>)
-
-- **WhatsApp corregge 3 difetti di sicurezza, incluso un bug Android sospettato di essere utilizzato in truffe**  
-  Fonte: The Hacker News, 20 Nov 2026, 17:57:20 UTC  
-  [Leggi](<https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html>)
-
-- **Il malware Android Bazuka utilizza sovrapposizioni di schermate false per nascondere il furto di credenziali e il controllo del dispositivo**  
-  Fonte: The Hacker News, 20 Nov 2026, 16:58:16 UTC  
-  [Leggi](<https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html>)
-
-
-<!-- Ultimo aggiornamento: 2026-11-27 15:50:52 UTC -->
+<!-- Ultimo aggiornamento: 2026-11-28 14:45:14 UTC -->
