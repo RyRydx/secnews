@@ -2,6 +2,18 @@
 
 ## Ultimi 7 giorni
 
+- **Webz.io lancia API self-service per il dark web con crediti mensili gratuiti**  
+  Fonte: BleepingComputer, 29 Nov 2026, 14:20:29 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/>)
+
+- **Il College Board conferma la violazione dei dati dopo modifiche non autorizzate della password**  
+  Fonte: BleepingComputer, 28 Nov 2026, 17:45:59 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/>)
+
+- **Le utilità Windows Q-Dir e DesktopOK sono state compromesse per spingere Python RAT**  
+  Fonte: BleepingComputer, 28 Nov 2026, 15:32:49 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/>)
+
 - **pCloud Password Manager colpito da un attacco informatico che coinvolge l'esposizione di indirizzi e-mail e tentativi di accesso**  
   Fonte: The Hacker News, 28 Nov 2026, 08:08:11 UTC  
   [Leggi](<https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html>)
@@ -90,21 +102,9 @@
   Fonte: The Hacker News, 26 Nov 2026, 19:39:57 UTC  
   [Leggi](<https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html>)
 
-- **Offerta Black Friday NordVPN: ottieni uno sconto del 78% sui piani VPN nel 2026**  
-  Fonte: BleepingComputer, 26 Nov 2026, 17:58:42 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/>)
-
-- **False interviste a esperti retribuiti si spacciano per brand per rubare gli accessi a Google**  
-  Fonte: BleepingComputer, 26 Nov 2026, 17:15:27 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/>)
-
 - **New York vieta i giocattoli chatbot basati sull’intelligenza artificiale, ma non in tempo per Natale**  
   Fonte: Graham Cluley, 26 Nov 2026, 15:28:04 UTC  
   [Leggi](<https://www.bitdefender.com/en-us/blog/hotforsecurity/new-york-bans-ai-chatbot-toys>)
-
-- **Il malware Remus ruba i messaggi Gmail tramite la falsa estensione Fogli Google**  
-  Fonte: BleepingComputer, 26 Nov 2026, 15:23:28 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/>)
 
 - **PolinRider, legato alla Corea del Nord, avvelena oltre 7.600 repository GitHub per diffondere malware**  
   Fonte: The Hacker News, 26 Nov 2026, 15:13:41 UTC  
@@ -262,17 +262,5 @@
   Fonte: Troy Hunt, 23 Nov 2026, 07:58:47 UTC  
   [Leggi](<https://www.troyhunt.com/heres-why-data-breach-disclosure-is-so-hard-lessons-from-hundreds-of-emails-with-hacked-companies/>)
 
-- **Aggiornamento settimanale 531: in modo ottimale.Dipendenze degli script e terze parti**  
-  Fonte: Troy Hunt, 22 Nov 2026, 05:24:12 UTC  
-  [Leggi](<https://www.troyhunt.com/weekly-update-531/>)
 
-- **OpenRouter abbandona 3 provider dopo che i ricercatori hanno scoperto mesi di furti tempestivi presso società di hosting AI**  
-  Fonte: The Hacker News, 22 Nov 2026, 05:06:55 UTC  
-  [Leggi](<https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html>)
-
-- **I ricercatori dimostrano Ghostscript Sandbox-Escape RCE tramite caricamenti di file predisposti nelle app più diffuse**  
-  Fonte: The Hacker News, 22 Nov 2026, 05:03:41 UTC  
-  [Leggi](<https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html>)
-
-
-<!-- Ultimo aggiornamento: 2026-11-28 14:45:14 UTC -->
+<!-- Ultimo aggiornamento: 2026-11-29 14:45:53 UTC -->
