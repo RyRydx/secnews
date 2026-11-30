@@ -2,6 +2,82 @@
 
 ## Ultimi 7 giorni
 
+- **L’intelligenza artificiale romperà la crittografia questa settimana?**  
+  Fonte: Schneier on Security, 30 Nov 2026, 17:45:16 UTC  
+  [Leggi](<https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html>)
+
+- **La botnet GreedyRat trasforma i TV Box Android violati in denaro tramite app legittime di condivisione della larghezza di banda**  
+  Fonte: The Hacker News, 30 Nov 2026, 16:38:52 UTC  
+  [Leggi](<https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html>)
+
+- **Gli hacker sfruttano il difetto critico di WordPress WP Rocket per violare i siti**  
+  Fonte: BleepingComputer, 30 Nov 2026, 16:20:14 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/>)
+
+- **La violazione di easyDNS espone le chiavi AWS dei clienti e gli hash delle password di posta, segnalando un uso improprio delle chiavi**  
+  Fonte: The Hacker News, 30 Nov 2026, 16:02:56 UTC  
+  [Leggi](<https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html>)
+
+- **⚡ Riepilogo settimanale: 1Violazione della password, attacchi all'iPhone, exploit Drupal e battaglia sulla backdoor della crittografia**  
+  Fonte: The Hacker News, 30 Nov 2026, 15:16:38 UTC  
+  [Leggi](<https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html>)
+
+- **Gli agenti IA possono ridurre gli angoli di sicurezza e tu non te ne accorgeresti nemmeno**  
+  Fonte: BleepingComputer, 30 Nov 2026, 15:01:11 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/>)
+
+- **La compagnia assicurativa Pacific Blue Cross indaga sull'attacco informatico**  
+  Fonte: BleepingComputer, 30 Nov 2026, 13:08:08 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/>)
+
+- **La campagna React2Keys basata sull'intelligenza artificiale ruba segreti da 400 organizzazioni**  
+  Fonte: BleepingComputer, 30 Nov 2026, 12:39:54 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/>)
+
+- **Un difetto critico di RabbitMQ OAuth2 potrebbe garantire l'accesso amministrativo senza credenziali**  
+  Fonte: The Hacker News, 30 Nov 2026, 12:23:02 UTC  
+  [Leggi](<https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html>)
+
+- **ThreatBook elimina la versione open source di CyberStrikeAI dopo che gli hacker la utilizzano per automatizzare gli attacchi**  
+  Fonte: The Hacker News, 30 Nov 2026, 12:04:14 UTC  
+  [Leggi](<https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html>)
+
+- **Recuperare l’intelligenza artificiale per il bene pubblico**  
+  Fonte: Schneier on Security, 30 Nov 2026, 12:03:29 UTC  
+  [Leggi](<https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html>)
+
+- **Il leader del gruppo com ottiene 14,5 anni per aver ricattato ragazze giovani**  
+  Fonte: BleepingComputer, 30 Nov 2026, 11:24:10 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/>)
+
+- **Un difetto critico di RubyGems avrebbe potuto consentire a qualsiasi editore di gemme di eseguire codice sul registro**  
+  Fonte: The Hacker News, 30 Nov 2026, 10:43:14 UTC  
+  [Leggi](<https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html>)
+
+- **Lo sviluppatore RuneScape rivela la violazione e avvisa i giocatori di modificare le password**  
+  Fonte: BleepingComputer, 30 Nov 2026, 10:10:14 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/>)
+
+- **La violazione dei dati di easyDNS espone le informazioni personali del cliente e le chiavi AWS**  
+  Fonte: BleepingComputer, 30 Nov 2026, 08:53:56 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/>)
+
+- **Il malware Android prende di mira 182 banche e utilizza l'intelligenza artificiale per trovare le vittime con più soldi**  
+  Fonte: The Hacker News, 30 Nov 2026, 08:51:11 UTC  
+  [Leggi](<https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html>)
+
+- **Il difetto critico Erlang/OTP TLS potrebbe consentire agli aggressori di impersonare server e intercettare traffico crittografato**  
+  Fonte: The Hacker News, 30 Nov 2026, 05:46:07 UTC  
+  [Leggi](<https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html>)
+
+- **Aggiornamento settimanale 532: HIBP CLI, MZK9-GH0, analisi della divulgazione delle violazioni AI**  
+  Fonte: Troy Hunt, 30 Nov 2026, 04:14:45 UTC  
+  [Leggi](<https://www.troyhunt.com/weekly-update-532/>)
+
+- **New Balance Japan subisce una violazione che espone 3,7 milioni di record di clienti**  
+  Fonte: BleepingComputer, 29 Nov 2026, 15:16:42 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/>)
+
 - **Webz.io lancia API self-service per il dark web con crediti mensili gratuiti**  
   Fonte: BleepingComputer, 29 Nov 2026, 14:20:29 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/>)
@@ -42,14 +118,6 @@
   Fonte: BleepingComputer, 27 Nov 2026, 15:09:40 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/>)
 
-- **Il tuo firewall non basta: il rischio nascosto delle macchine virtuali non gestite**  
-  Fonte: BleepingComputer, 27 Nov 2026, 15:00:10 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/>)
-
-- **Malwarebytes Antivirus: sconto del 50% durante il Black Friday 2026**  
-  Fonte: BleepingComputer, 27 Nov 2026, 14:22:06 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/>)
-
 - **Le recenti interruzioni hanno cause economiche**  
   Fonte: Schneier on Security, 27 Nov 2026, 12:02:23 UTC  
   [Leggi](<https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html>)
@@ -58,33 +126,13 @@
   Fonte: The Hacker News, 27 Nov 2026, 11:49:34 UTC  
   [Leggi](<https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html>)
 
-- **Microsoft rimuove il ruolo del server WSUS in Windows Server 2028**  
-  Fonte: BleepingComputer, 27 Nov 2026, 11:18:36 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/>)
-
 - **Come mantenere aggiornata la tua immagine della sicurezza quando gli aggressori si muovono alla velocità dell'intelligenza artificiale**  
   Fonte: The Hacker News, 27 Nov 2026, 10:32:18 UTC  
   [Leggi](<https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html>)
 
-- **Drupal avverte di una nuova falla di acquisizione del sito sfruttata negli attacchi**  
-  Fonte: BleepingComputer, 27 Nov 2026, 10:10:15 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/>)
-
-- **SAP conferma l'incidente di sicurezza dopo un'attività sospetta su GitHub**  
-  Fonte: BleepingComputer, 27 Nov 2026, 09:56:36 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/>)
-
 - **Gli hacker attaccano i download ufficiali di Q-Dir e DesktopOK per distribuire malware di accesso remoto**  
   Fonte: The Hacker News, 27 Nov 2026, 09:29:30 UTC  
   [Leggi](<https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html>)
-
-- **Microsoft invia una hotpatch di emergenza per risolvere i crash di Windows Server**  
-  Fonte: BleepingComputer, 27 Nov 2026, 09:08:16 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/>)
-
-- **La nuova falla NFS2ROOT Linux può consentire agli aggressori di ottenere privilegi di root**  
-  Fonte: BleepingComputer, 27 Nov 2026, 08:06:58 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/>)
 
 - **La Svizzera conferma che gli attacchi informatici assistiti dall’intelligenza artificiale hanno violato gli operatori delle infrastrutture critiche**  
   Fonte: The Hacker News, 27 Nov 2026, 06:04:20 UTC  
@@ -93,10 +141,6 @@
 - **Cacti Zero-Day senza patch consente RCE in sole quattro richieste HTTP tramite accesso ospite**  
   Fonte: The Hacker News, 27 Nov 2026, 05:48:20 UTC  
   [Leggi](<https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html>)
-
-- **OpenAI avverte che GPT-6.2 Astra raggiungerà i limiti di utilizzo il 40% più velocemente perché ha risolto un bug**  
-  Fonte: BleepingComputer, 26 Nov 2026, 21:06:22 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/>)
 
 - **ThreatsDay: 10 milioni di servizi NGINX a rischio, oltre 250 estensioni dannose, dirottamento di server AI e altre 17 storie**  
   Fonte: The Hacker News, 26 Nov 2026, 19:39:57 UTC  
@@ -222,45 +266,5 @@
   Fonte: The Hacker News, 24 Nov 2026, 06:02:45 UTC  
   [Leggi](<https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html>)
 
-- **Webworm sospettato di modificare la VPN SoftEther per eludere il rilevamento e nascondere l'accesso remoto**  
-  Fonte: The Hacker News, 23 Nov 2026, 17:45:15 UTC  
-  [Leggi](<https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html>)
 
-- **⚡ Riepilogo settimanale: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell e un sacco di problemi con Shell**  
-  Fonte: The Hacker News, 23 Nov 2026, 15:10:48 UTC  
-  [Leggi](<https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html>)
-
-- **Un difetto critico del parser binario consente l'iniezione di JavaScript tramite definizioni di parser dannose**  
-  Fonte: The Hacker News, 23 Nov 2026, 13:22:20 UTC  
-  [Leggi](<https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html>)
-
-- **Gli hacker sfruttano il difetto critico di ScreenConnect per prendere il controllo dei PC dei tecnici MSP senza preavviso**  
-  Fonte: The Hacker News, 23 Nov 2026, 12:41:04 UTC  
-  [Leggi](<https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html>)
-
-- **N-able rivela una vulnerabilità critica di Mail Assure rilevata durante l'indagine sulla violazione**  
-  Fonte: The Hacker News, 23 Nov 2026, 12:28:09 UTC  
-  [Leggi](<https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html>)
-
-- **Gli esseri umani hanno diritti.Le macchine no.**  
-  Fonte: Schneier on Security, 23 Nov 2026, 12:00:54 UTC  
-  [Leggi](<https://www.schneier.com/blog/archives/2026/11/humans-have-rights-machines-do-not.html>)
-
-- **Gli hacker sfruttano il difetto critico della libreria ASP.NET anti-CSRF che consente RCE non autenticato**  
-  Fonte: The Hacker News, 23 Nov 2026, 09:11:56 UTC  
-  [Leggi](<https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html>)
-
-- **Gli hacker hanno sfruttato la falla di GL.iNet Cloud per installare malware su router e dispositivi KVM**  
-  Fonte: The Hacker News, 23 Nov 2026, 09:04:08 UTC  
-  [Leggi](<https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html>)
-
-- **Gli attacchi informatici assistiti dall’intelligenza artificiale innescano pagamenti non autorizzati presso banche indiane e aziende fintech**  
-  Fonte: The Hacker News, 23 Nov 2026, 08:24:15 UTC  
-  [Leggi](<https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html>)
-
-- **Ecco perché la divulgazione delle violazioni dei dati è così difficile: lezioni da centinaia di e-mail con aziende hackerate**  
-  Fonte: Troy Hunt, 23 Nov 2026, 07:58:47 UTC  
-  [Leggi](<https://www.troyhunt.com/heres-why-data-breach-disclosure-is-so-hard-lessons-from-hundreds-of-emails-with-hacked-companies/>)
-
-
-<!-- Ultimo aggiornamento: 2026-11-29 14:45:53 UTC -->
+<!-- Ultimo aggiornamento: 2026-11-30 17:47:21 UTC -->
