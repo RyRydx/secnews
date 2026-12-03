@@ -2,6 +2,94 @@
 
 ## Ultimi 7 giorni
 
+- **Gli hacker legati all’Iran intensificano la campagna contro i sistemi idrici ed energetici di Stati Uniti e Regno Unito**  
+  Fonte: The Hacker News, 03 Dec 2026, 05:44:47 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html>)
+
+- **Podcast di Smashing Security n. 495: Come un uomo si è svegliato da un intervento chirurgico con un messaggio ricevuto dal ginocchio**  
+  Fonte: Graham Cluley, 03 Dec 2026, 00:15:42 UTC  
+  [Leggi](<https://grahamcluley.com/smashing-security-podcast-495/>)
+
+- **La violazione dei dati di OSAIC Wealth ha un impatto sulle informazioni personali di 3,3 milioni di persone**  
+  Fonte: BleepingComputer, 02 Dec 2026, 22:32:39 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/>)
+
+- **Un attacco di intelligenza artificiale autonoma ha preso di mira Perplexity per rubare le credenziali del cloud**  
+  Fonte: BleepingComputer, 02 Dec 2026, 21:06:22 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/>)
+
+- **Il nuovo malware Android TZRat trasmette silenziosamente in streaming gli schermi delle vittime**  
+  Fonte: BleepingComputer, 02 Dec 2026, 20:57:23 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/>)
+
+- **Strumento di pentest AI utilizzato per violare i server Linux dell'ISP e rubare i dati dei clienti**  
+  Fonte: BleepingComputer, 02 Dec 2026, 19:30:57 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/>)
+
+- **Foxconn conferma la violazione della sicurezza dopo che gli hacker hanno chiesto 15 milioni di dollari**  
+  Fonte: BleepingComputer, 02 Dec 2026, 19:28:48 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/>)
+
+- **Gli agenti IA stanno trasformando il Web aperto in un Web checkpoint**  
+  Fonte: BleepingComputer, 02 Dec 2026, 17:18:56 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/>)
+
+- **pCloud conferma che gli hacker hanno avuto accesso ai depositi di password crittografati**  
+  Fonte: BleepingComputer, 02 Dec 2026, 16:06:23 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/>)
+
+- **Google risolve i difetti del decoder video Android e dell'IMS che potrebbero consentire l'RCE senza l'interazione dell'utente**  
+  Fonte: The Hacker News, 02 Dec 2026, 15:30:43 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html>)
+
+- **I legislatori indagano sulla sicurezza dei dati presso le società di verifica dell'identità**  
+  Fonte: Krebs on Security, 02 Dec 2026, 15:17:48 UTC  
+  [Leggi](<https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/>)
+
+- **HPE risolve due difetti di classe 10.0 che potrebbero consentire l’acquisizione completa dell’appliance e l’accesso ai dati**  
+  Fonte: The Hacker News, 02 Dec 2026, 14:57:04 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html>)
+
+- **Varlock si unisce a Cloudflare**  
+  Fonte: Cloudflare Blog - Security, 02 Dec 2026, 14:00:00 UTC  
+  [Leggi](<https://blog.cloudflare.com/varlock-joins-cloudflare/>)
+
+- **La nuova vulnerabilità Django4Shell abilita Django RCE tramite la convalida del modulo GeoDjango**  
+  Fonte: The Hacker News, 02 Dec 2026, 13:30:23 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html>)
+
+- **WhatsApp blocca gli accessi sugli iPhone con versioni iOS precedenti**  
+  Fonte: BleepingComputer, 02 Dec 2026, 13:05:42 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/>)
+
+- **Rilevamento della posizione utilizzando la meccanica quantistica**  
+  Fonte: Schneier on Security, 02 Dec 2026, 12:04:37 UTC  
+  [Leggi](<https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html>)
+
+- **HPE segnala la presenza di credenziali hardcoded nella piattaforma Networking COP**  
+  Fonte: BleepingComputer, 02 Dec 2026, 11:31:04 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/>)
+
+- **Fondamentale non significa facile: le domande di sicurezza che i leader aziendali dovrebbero porre sull'intelligenza artificiale**  
+  Fonte: The Hacker News, 02 Dec 2026, 11:30:00 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html>)
+
+- **L'FBI mette in guardia dai truffatori che si spacciano per venture capitalist europei**  
+  Fonte: BleepingComputer, 02 Dec 2026, 10:16:28 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/>)
+
+- **Il nuovo malware Android TZRat dirotta silenziosamente i telefoni e trasmette in streaming gli schermi delle vittime**  
+  Fonte: The Hacker News, 02 Dec 2026, 09:26:17 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html>)
+
+- **Google aggiorna le funzionalità di sicurezza e protezione dalle truffe di Android**  
+  Fonte: BleepingComputer, 02 Dec 2026, 08:54:02 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/>)
+
+- **Microsoft descrive nel dettaglio un attacco ISP assistito dall'intelligenza artificiale che ha compromesso tre server peer in 13 minuti**  
+  Fonte: The Hacker News, 02 Dec 2026, 06:22:12 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html>)
+
 - **Il bug di Docker Sandbox potrebbe far trapelare le chiavi API AI tramite aggiornamenti dannosi**  
   Fonte: BleepingComputer, 01 Dec 2026, 21:59:05 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/>)
@@ -18,10 +106,6 @@
   Fonte: BleepingComputer, 01 Dec 2026, 18:07:57 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/>)
 
-- **La divulgazione della crittografia antropica suscita reazioni negative dopo il panico RSA**  
-  Fonte: BleepingComputer, 01 Dec 2026, 17:50:15 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/>)
-
 - **WhatsApp obbliga gli utenti iPhone ad aggiornare iOS mentre si diffondono attacchi malware basati su siti web**  
   Fonte: The Hacker News, 01 Dec 2026, 16:50:26 UTC  
   [Leggi](<https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html>)
@@ -30,27 +114,11 @@
   Fonte: The Hacker News, 01 Dec 2026, 16:31:45 UTC  
   [Leggi](<https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html>)
 
-- **Google consente agli utenti di disattivare la formazione basata sull'intelligenza artificiale sull'attività di ricerca senza disabilitare la cronologia delle ricerche**  
-  Fonte: BleepingComputer, 01 Dec 2026, 16:10:33 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/>)
-
 - **Un difetto dei sandbox Docker consente agli aggiornamenti dannosi del kit di agenti AI di rubare le chiavi API degli sviluppatori**  
   Fonte: The Hacker News, 01 Dec 2026, 15:40:23 UTC  
   [Leggi](<https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html>)
 
-- **Perché il Service Desk deve riconsiderare la verifica dell'identità**  
-  Fonte: BleepingComputer, 01 Dec 2026, 15:01:11 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/>)
-
-- **La JERA, la più grande compagnia elettrica del Giappone, è stata violata, le operazioni non sono state influenzate**  
-  Fonte: BleepingComputer, 01 Dec 2026, 14:18:36 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/>)
-
-- **La CISA ordina alle agenzie federali di applicare patch ai server HFS entro giovedì**  
-  Fonte: BleepingComputer, 01 Dec 2026, 13:08:08 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/>)
-
-- **Gli hacker si sono riversati su Face e GitHub con oltre 5.000 giochi falsi che attirano malware**  
+- **Gli hacker si sono riversati su Face e GitHub con oltre 5.000 trucchetti per giochi falsi che attirano malware**  
   Fonte: The Hacker News, 01 Dec 2026, 12:36:27 UTC  
   [Leggi](<https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html>)
 
@@ -58,17 +126,9 @@
   Fonte: Schneier on Security, 01 Dec 2026, 12:02:04 UTC  
   [Leggi](<https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html>)
 
-- **Microsoft implementa i controlli MFA Entra ID per bloccare le frodi automatizzate**  
-  Fonte: BleepingComputer, 01 Dec 2026, 11:56:28 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/>)
-
 - **3 mosse vincenti per aumentare i profitti MSSP e tenere sotto controllo i costi SOC**  
   Fonte: The Hacker News, 01 Dec 2026, 11:33:30 UTC  
   [Leggi](<https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html>)
-
-- **La CISA mette in guardia contro gli hacker che utilizzano strumenti di intelligenza artificiale per prendere di mira le agenzie federali**  
-  Fonte: BleepingComputer, 01 Dec 2026, 10:47:28 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/>)
 
 - **Lo strumento di hacking AI ARTEX utilizzato dai criminali informatici può essere violato dai suoi stessi obiettivi**  
   Fonte: The Hacker News, 01 Dec 2026, 10:23:27 UTC  
@@ -81,10 +141,6 @@
 - **Il difetto del kernel Linux USB2Shell consente ai dispositivi USB dannosi di ottenere l'accesso root senza effettuare il login**  
   Fonte: The Hacker News, 01 Dec 2026, 07:38:25 UTC  
   [Leggi](<https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html>)
-
-- **Xerox sostituisce le etichette QR delle stampanti del Regno Unito dopo che il vecchio dominio pubblica materiale pornografico**  
-  Fonte: BleepingComputer, 01 Dec 2026, 07:00:00 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/>)
 
 - **Gli hacker violano il sistema di permessi di esportazione militare canadese con un sospetto attacco assistito dall'intelligenza artificiale**  
   Fonte: The Hacker News, 01 Dec 2026, 06:26:48 UTC  
@@ -105,18 +161,6 @@
 - **Claude AI rileva un attacco quantistico alla matematica ML-KEM e ML-DSA, ma è tutt'altro che pratico**  
   Fonte: The Hacker News, 01 Dec 2026, 02:29:47 UTC  
   [Leggi](<https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html>)
-
-- **Il nuovo aggiornamento di Google Authenticator blocca gli utenti iOS 27 fuori dagli account**  
-  Fonte: BleepingComputer, 30 Nov 2026, 23:16:29 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/>)
-
-- **Turnitin conferma i dati degli studenti esposti nella violazione della piattaforma educativa**  
-  Fonte: BleepingComputer, 30 Nov 2026, 21:26:26 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/>)
-
-- **Il dm della farmacia tedesca rivela la violazione dei dati dei clienti di Bazaarvoice**  
-  Fonte: BleepingComputer, 30 Nov 2026, 20:18:59 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/>)
 
 - **Il nuovo attacco Weight2Shell nasconde backdoor AI che si attivano su hardware specifico**  
   Fonte: The Hacker News, 30 Nov 2026, 17:53:41 UTC  
@@ -162,7 +206,7 @@
   Fonte: The Hacker News, 30 Nov 2026, 05:46:07 UTC  
   [Leggi](<https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html>)
 
-- **Aggiornamento settimanale 532: HIBP CLI, MZK9-GH0, analisi della divulgazione delle violazioni AI**  
+- **Aggiornamento settimanale 532: HIBP CLI, MZK9-GH0, analisi della divulgazione delle violazioni dell'intelligenza artificiale**  
   Fonte: Troy Hunt, 30 Nov 2026, 04:14:45 UTC  
   [Leggi](<https://www.troyhunt.com/weekly-update-532/>)
 
@@ -230,53 +274,5 @@
   Fonte: The Hacker News, 26 Nov 2026, 06:44:46 UTC  
   [Leggi](<https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html>)
 
-- **13 pacchetti NuGet dannosi trasformano false valutazioni dei lavori .NET in trappole per la distribuzione di malware**  
-  Fonte: The Hacker News, 26 Nov 2026, 03:48:52 UTC  
-  [Leggi](<https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html>)
 
-- **Smashing Security podcast #494: Il russo accusato di spiare Palantir da Starbucks**  
-  Fonte: Graham Cluley, 26 Nov 2026, 00:10:12 UTC  
-  [Leggi](<https://grahamcluley.com/smashing-security-podcast-494/>)
-
-- **Gli hacker sfruttano due difetti del GeoServer mentre i ricercatori avvertono delle catene RCE non autenticate**  
-  Fonte: The Hacker News, 25 Nov 2026, 12:48:54 UTC  
-  [Leggi](<https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html>)
-
-- **L'Agenzia per i Crimini Finanziari del Tesoro degli Stati Uniti mette offline alcuni sistemi dopo un'intrusione informatica**  
-  Fonte: The Hacker News, 25 Nov 2026, 12:30:08 UTC  
-  [Leggi](<https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html>)
-
-- **Monitoraggio degli episodi di hacking utilizzando strumenti di intelligenza artificiale**  
-  Fonte: Schneier on Security, 25 Nov 2026, 12:07:21 UTC  
-  [Leggi](<https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html>)
-
-- **La correzione delle credenziali è lenta quando non sai cosa si romperà**  
-  Fonte: The Hacker News, 25 Nov 2026, 11:51:48 UTC  
-  [Leggi](<https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html>)
-
-- **Drupal Fail2Install Dettagli sugli exploit emergono mentre il difetto critico di RCE affronta lo sfruttamento attivo**  
-  Fonte: The Hacker News, 25 Nov 2026, 11:23:26 UTC  
-  [Leggi](<https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html>)
-
-- **All'ex dipendente di OpenAI accusato di aver disturbato gli uffici della società è stata concessa una cauzione di 1 milione di dollari**  
-  Fonte: The Hacker News, 25 Nov 2026, 10:43:07 UTC  
-  [Leggi](<https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html>)
-
-- **Gli hacker hanno sfruttato la falla CVSS 10.0 Hex.pm RCE per compromettere 6 server di registro dei pacchetti**  
-  Fonte: The Hacker News, 25 Nov 2026, 09:06:59 UTC  
-  [Leggi](<https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html>)
-
-- **Gli hacker compromettono 24 server di gestione dei Check Point in una sospetta campagna di attacco guidata dall'intelligenza artificiale**  
-  Fonte: The Hacker News, 25 Nov 2026, 06:50:19 UTC  
-  [Leggi](<https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html>)
-
-- **Gli hacker affiliati a Com prendono il controllo degli account cloud tramite Vishing per furto di dati ed estorsione**  
-  Fonte: The Hacker News, 25 Nov 2026, 06:37:06 UTC  
-  [Leggi](<https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html>)
-
-- **WordPress blocca sei plugin WP Connect backdoor prima che le versioni dannose vengano pubblicate**  
-  Fonte: The Hacker News, 25 Nov 2026, 06:21:12 UTC  
-  [Leggi](<https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html>)
-
-
-<!-- Ultimo aggiornamento: 2026-12-02 00:43:29 UTC -->
+<!-- Ultimo aggiornamento: 2026-12-03 05:54:55 UTC -->
