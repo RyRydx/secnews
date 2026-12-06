@@ -2,6 +2,26 @@
 
 ## Ultimi 7 giorni
 
+- **Mixpanel rivela una nuova violazione della sicurezza che ha un impatto sui clienti**  
+  Fonte: BleepingComputer, 05 Dec 2026, 20:33:30 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/>)
+
+- **Anthropic, OpenAI conferma i difetti nella crittografia che protegge Internet**  
+  Fonte: BleepingComputer, 05 Dec 2026, 19:29:11 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/>)
+
+- **OpenAI e Anthropic confermano le debolezze della crittografia Internet rilevate durante i test del modello AI**  
+  Fonte: The Hacker News, 05 Dec 2026, 18:12:30 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html>)
+
+- **L'FBI avverte che gli hacker stanno utilizzando l'intelligenza artificiale autonoma per attaccare il governo e le infrastrutture critiche**  
+  Fonte: The Hacker News, 05 Dec 2026, 17:28:53 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html>)
+
+- **GL.iNet ammette di utilizzare reverse shell sui router durante la risposta alla violazione**  
+  Fonte: BleepingComputer, 05 Dec 2026, 15:05:15 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/>)
+
 - **CTM360: Le pagine false di Google Play e App Store spingono le truffe nei casinò**  
   Fonte: BleepingComputer, 05 Dec 2026, 14:10:19 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/>)
@@ -109,18 +129,6 @@
 - **DoorDash rivela la violazione dei dati causata da un attacco informatico basato sull'intelligenza artificiale**  
   Fonte: BleepingComputer, 04 Dec 2026, 01:08:48 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/>)
-
-- **Le app false di Meta Ads Manager nell'App Store hanno rubato gli account Facebook**  
-  Fonte: BleepingComputer, 03 Dec 2026, 22:14:03 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/>)
-
-- **L'American Bar Association combatte gli attacchi informatici basati sull'intelligenza artificiale**  
-  Fonte: BleepingComputer, 03 Dec 2026, 21:39:06 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/>)
-
-- **Il difetto critico di vBulletin consente agli aggressori di eseguire comandi senza effettuare l'accesso**  
-  Fonte: BleepingComputer, 03 Dec 2026, 21:04:26 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/>)
 
 - **Un grave difetto del kernel Linux vecchio di 21 anni consente agli aggressori di aggirare i firewall con pacchetti IPv6 creati appositamente**  
   Fonte: The Hacker News, 03 Dec 2026, 18:23:43 UTC  
@@ -306,21 +314,13 @@
   Fonte: The Hacker News, 30 Nov 2026, 15:16:38 UTC  
   [Leggi](<https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html>)
 
-- **Un difetto critico di RabbitMQ OAuth2 potrebbe garantire l'accesso amministrativo senza credenziali**  
-  Fonte: The Hacker News, 30 Nov 2026, 12:23:02 UTC  
-  [Leggi](<https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html>)
-
-- **ThreatBook elimina la versione open source di CyberStrikeAI dopo che gli hacker la utilizzano per automatizzare gli attacchi**  
-  Fonte: The Hacker News, 30 Nov 2026, 12:04:14 UTC  
-  [Leggi](<https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html>)
-
 - **Recuperare l’intelligenza artificiale per il bene pubblico**  
   Fonte: Schneier on Security, 30 Nov 2026, 12:03:29 UTC  
   [Leggi](<https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html>)
 
-- **Aggiornamento settimanale 532: HIBP CLI, MZK9-GH0, analisi della divulgazione delle violazioni AI**  
+- **Aggiornamento settimanale 532: HIBP CLI, MZK9-GH0, analisi della divulgazione delle violazioni dell'intelligenza artificiale**  
   Fonte: Troy Hunt, 30 Nov 2026, 04:14:45 UTC  
   [Leggi](<https://www.troyhunt.com/weekly-update-532/>)
 
 
-<!-- Ultimo aggiornamento: 2026-12-05 14:55:43 UTC -->
+<!-- Ultimo aggiornamento: 2026-12-06 14:54:30 UTC -->
