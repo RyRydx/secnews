@@ -2,6 +2,90 @@
 
 ## Ultimi 7 giorni
 
+- **Nestlé indaga sull'attacco informatico rivendicato da due gruppi di hacker**  
+  Fonte: BleepingComputer, 08 Dec 2026, 16:41:24 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/>)
+
+- **Quando non c'è patch: cinque livelli di cui un MSP ha bisogno contro gli attacchi zero-day**  
+  Fonte: BleepingComputer, 08 Dec 2026, 15:01:11 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/>)
+
+- **Cosa sa Apple dei suoi utenti**  
+  Fonte: Schneier on Security, 08 Dec 2026, 12:07:27 UTC  
+  [Leggi](<https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html>)
+
+- **5 attacchi AI del 2026: cosa testare subito sul tuo sito web**  
+  Fonte: The Hacker News, 08 Dec 2026, 11:39:46 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html>)
+
+- **La CISA ordina ai federali di mitigare il difetto sfruttato dell'Exchange entro giovedì**  
+  Fonte: BleepingComputer, 08 Dec 2026, 11:35:20 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/>)
+
+- **Linux emette oltre 2.300 notifiche CVE in 2 settimane, incluso un difetto di dirottamento della porta TCP vecchio di 9 anni**  
+  Fonte: The Hacker News, 08 Dec 2026, 11:20:18 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html>)
+
+- **Un gruppo di hacker iraniano mostra minacce di bombe sui tablet dei detenuti statunitensi**  
+  Fonte: Graham Cluley, 08 Dec 2026, 11:18:25 UTC  
+  [Leggi](<https://www.bitdefender.com/en-us/blog/hotforsecurity/iranian-hacking-group-bomb-threats-us-jail>)
+
+- **Google rilascia Android 18 Beta 1 con protezioni dagli attacchi NFC Relay e codec PNG Rust**  
+  Fonte: The Hacker News, 08 Dec 2026, 10:49:13 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html>)
+
+- **Australia Post rivela una violazione dei dati che colpisce 5 milioni di clienti**  
+  Fonte: BleepingComputer, 08 Dec 2026, 09:57:06 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/>)
+
+- **HashiCorp esorta gli utenti a sospendere gli aggiornamenti automatizzati di Terraform e Vault dopo l'attacco CI**  
+  Fonte: The Hacker News, 08 Dec 2026, 08:48:17 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html>)
+
+- **Woolworths chiude il sito web e gli acquisti online dopo una nuova violazione**  
+  Fonte: BleepingComputer, 08 Dec 2026, 08:38:40 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/>)
+
+- **WhatsApp implementa il rilevamento delle truffe sul dispositivo preservando la crittografia end-to-end**  
+  Fonte: The Hacker News, 08 Dec 2026, 07:44:42 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html>)
+
+- **Fortra revoca tutte le chiavi di licenza di Cobalt Strike dopo l'attacco informatico**  
+  Fonte: BleepingComputer, 08 Dec 2026, 07:36:09 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/>)
+
+- **Aggiornamento settimanale 533: La violazione della LifeStance**  
+  Fonte: Troy Hunt, 08 Dec 2026, 07:33:31 UTC  
+  [Leggi](<https://www.troyhunt.com/weekly-update-533/>)
+
+- **CISA mette in guardia contro difetti critici di Microsoft Exchange che gli hacker stanno sfruttando per prendere di mira gli account di posta elettronica**  
+  Fonte: The Hacker News, 08 Dec 2026, 06:10:57 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html>)
+
+- **AARP mette i sistemi offline per problemi di sicurezza legati all'intelligenza artificiale**  
+  Fonte: BleepingComputer, 08 Dec 2026, 01:25:53 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/>)
+
+- **Gli hacker inondano GitHub con false app Windows per diffondere infostealer**  
+  Fonte: BleepingComputer, 07 Dec 2026, 22:32:02 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/>)
+
+- **Gli hacker sfruttano i difetti dei driver NVIDIA nella violazione dell'hypervisor NHN Cloud**  
+  Fonte: BleepingComputer, 07 Dec 2026, 22:15:18 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/>)
+
+- **L’attacco informatico di LG Energy Solution interrompe la produzione globale**  
+  Fonte: BleepingComputer, 07 Dec 2026, 20:30:40 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/>)
+
+- **La violazione di GitHub di HashiCorp espone le chiavi utilizzate per pubblicare software**  
+  Fonte: BleepingComputer, 07 Dec 2026, 18:25:28 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/>)
+
+- **Un hacker assistito dall'intelligenza artificiale viola i server Apereo CAS e ruba circa 9.000 segreti MFA**  
+  Fonte: The Hacker News, 07 Dec 2026, 17:50:04 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html>)
+
 - **⚡ Riepilogo: Exchange 0-Day, kit di exploit per iPhone, attacchi basati sull'intelligenza artificiale, server MCP falsi e altro ancora**  
   Fonte: The Hacker News, 07 Dec 2026, 16:12:42 UTC  
   [Leggi](<https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html>)
@@ -38,14 +122,6 @@
   Fonte: BleepingComputer, 07 Dec 2026, 11:18:27 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/>)
 
-- **CISA avverte di una vulnerabilità di Microsoft Azure attivamente sfruttata**  
-  Fonte: BleepingComputer, 07 Dec 2026, 09:34:17 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/>)
-
-- **Microsoft avverte dello sfruttamento zero-day di Exchange Server negli attacchi**  
-  Fonte: BleepingComputer, 07 Dec 2026, 08:30:41 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/>)
-
 - **Gli hacker patchwork prendono di mira 123 organizzazioni in campagne di spionaggio utilizzando la backdoor BADNEWS**  
   Fonte: The Hacker News, 07 Dec 2026, 08:28:10 UTC  
   [Leggi](<https://thehackernews.com/2026/12/patchwork-hackers-target-123.html>)
@@ -58,34 +134,6 @@
   Fonte: The Hacker News, 07 Dec 2026, 05:42:14 UTC  
   [Leggi](<https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html>)
 
-- **L'honeypot ArtexPot sfrutta i difetti dell'IA ARTEX per hackerare gli aggressori**  
-  Fonte: BleepingComputer, 06 Dec 2026, 21:27:55 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/>)
-
-- **Liberty Mutual indaga sulla violazione dei dati dopo che gli hacker hanno inviato e-mail ai clienti**  
-  Fonte: BleepingComputer, 06 Dec 2026, 21:01:30 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/>)
-
-- **Il principale gruppo finanziario colpito da un attacco informatico mette offline i sistemi**  
-  Fonte: BleepingComputer, 06 Dec 2026, 18:36:49 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/>)
-
-- **L’FBI sollecita difese automatizzate contro gli attacchi informatici basati sull’intelligenza artificiale**  
-  Fonte: BleepingComputer, 06 Dec 2026, 17:23:14 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/>)
-
-- **La violazione dei dati sulla fecondazione in vitro di Monash mette a nudo la fertilità e i dati dei pazienti**  
-  Fonte: BleepingComputer, 06 Dec 2026, 15:13:25 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/>)
-
-- **Mixpanel rivela una nuova violazione della sicurezza che ha un impatto sui clienti**  
-  Fonte: BleepingComputer, 05 Dec 2026, 20:33:30 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/>)
-
-- **Anthropic, OpenAI conferma i difetti nella crittografia che protegge Internet**  
-  Fonte: BleepingComputer, 05 Dec 2026, 19:29:11 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/>)
-
 - **OpenAI e Anthropic confermano le debolezze della crittografia Internet rilevate durante i test del modello AI**  
   Fonte: The Hacker News, 05 Dec 2026, 18:12:30 UTC  
   [Leggi](<https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html>)
@@ -93,14 +141,6 @@
 - **L'FBI avverte che gli hacker stanno utilizzando l'intelligenza artificiale autonoma per attaccare il governo e le infrastrutture critiche**  
   Fonte: The Hacker News, 05 Dec 2026, 17:28:53 UTC  
   [Leggi](<https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html>)
-
-- **GL.iNet ammette di utilizzare reverse shell sui router durante la risposta alla violazione**  
-  Fonte: BleepingComputer, 05 Dec 2026, 15:05:15 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/>)
-
-- **CTM360: Le pagine false di Google Play e App Store spingono le truffe nei casinò**  
-  Fonte: BleepingComputer, 05 Dec 2026, 14:10:19 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/>)
 
 - **La violazione dei dati a Woolworths potrebbe essere la più grande mai vista in Australia: sono stati esposti fino a 14 milioni di clienti**  
   Fonte: Graham Cluley, 05 Dec 2026, 12:11:20 UTC  
@@ -270,49 +310,5 @@
   Fonte: The Hacker News, 02 Dec 2026, 06:22:12 UTC  
   [Leggi](<https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html>)
 
-- **WhatsApp obbliga gli utenti iPhone ad aggiornare iOS mentre si diffondono attacchi malware basati su siti web**  
-  Fonte: The Hacker News, 01 Dec 2026, 16:50:26 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html>)
 
-- **Google e l'intelligenza artificiale antropica hanno scoperto un difetto UEFI vecchio di 18 anni che può bypassare l'avvio sicuro**  
-  Fonte: The Hacker News, 01 Dec 2026, 16:31:45 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html>)
-
-- **Un difetto dei sandbox Docker consente agli aggiornamenti dannosi del kit di agenti AI di rubare le chiavi API degli sviluppatori**  
-  Fonte: The Hacker News, 01 Dec 2026, 15:40:23 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html>)
-
-- **Gli hacker si sono riversati su Face e GitHub con oltre 5.000 trucchetti per giochi falsi che attirano malware**  
-  Fonte: The Hacker News, 01 Dec 2026, 12:36:27 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html>)
-
-- **Un piano in tre punti per la regolamentazione dell’IA**  
-  Fonte: Schneier on Security, 01 Dec 2026, 12:02:04 UTC  
-  [Leggi](<https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html>)
-
-- **3 mosse vincenti per aumentare i profitti MSSP e tenere sotto controllo i costi SOC**  
-  Fonte: The Hacker News, 01 Dec 2026, 11:33:30 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html>)
-
-- **Lo strumento di hacking AI ARTEX utilizzato dai criminali informatici può essere violato dai suoi stessi obiettivi**  
-  Fonte: The Hacker News, 01 Dec 2026, 10:23:27 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html>)
-
-- **Trovato nuovo spyware per Windows Protopterus che prendeva di mira le famiglie di prigionieri politici azeri**  
-  Fonte: The Hacker News, 01 Dec 2026, 09:37:01 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html>)
-
-- **Il difetto del kernel Linux USB2Shell consente ai dispositivi USB dannosi di ottenere l'accesso root senza effettuare il login**  
-  Fonte: The Hacker News, 01 Dec 2026, 07:38:25 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html>)
-
-- **Gli hacker violano il sistema di permessi di esportazione militare del Canada in un sospetto attacco assistito dall'intelligenza artificiale**  
-  Fonte: The Hacker News, 01 Dec 2026, 06:26:48 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html>)
-
-- **Gli hacker prendono di mira il difetto critico di WP Rocket che consente l'esecuzione di codice remoto non autenticato**  
-  Fonte: The Hacker News, 01 Dec 2026, 06:20:22 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html>)
-
-
-<!-- Ultimo aggiornamento: 2026-12-07 17:53:49 UTC -->
+<!-- Ultimo aggiornamento: 2026-12-08 17:27:07 UTC -->
