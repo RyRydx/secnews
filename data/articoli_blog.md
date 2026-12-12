@@ -2,6 +2,34 @@
 
 ## Ultimi 7 giorni
 
+- **La violazione dei dati di EVE Online svela le identità reali dei giocatori**  
+  Fonte: BleepingComputer, 12 Dec 2026, 17:50:56 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/>)
+
+- **Gli attacchi informatici basati sull'intelligenza artificiale possono essere interrotti da Tetris e Breakout**  
+  Fonte: BleepingComputer, 12 Dec 2026, 15:16:54 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/>)
+
+- **Le app mobili sono in prima linea nella criminalità informatica finanziaria**  
+  Fonte: BleepingComputer, 12 Dec 2026, 14:10:19 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/>)
+
+- **Il registro esorta gli utenti interessati a spostare fondi poiché la firma di chiavi private a rischio di difetti in 8 app crittografiche**  
+  Fonte: The Hacker News, 12 Dec 2026, 11:48:35 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html>)
+
+- **HashiCorp conferma che la violazione di HCP Terraform ha colpito i clienti poiché il servizio rimane offline**  
+  Fonte: The Hacker News, 12 Dec 2026, 10:53:27 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html>)
+
+- **Gli hacker NemesIIS utilizzano ARTEX AI per cercare chiavi ASP.NET che potrebbero preservare l'accesso post-patch**  
+  Fonte: The Hacker News, 12 Dec 2026, 10:10:06 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html>)
+
+- **Microsoft descrive la backdoor di Windows ShadowWraith che compila ed esegue C# in memoria**  
+  Fonte: The Hacker News, 12 Dec 2026, 09:44:28 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html>)
+
 - **Blog sui calamari del venerdì: foto di calamari giganti dall'Oceano Antartico**  
   Fonte: Schneier on Security, 11 Dec 2026, 22:06:33 UTC  
   [Leggi](<https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html>)
@@ -78,11 +106,15 @@
   Fonte: BleepingComputer, 11 Dec 2026, 08:23:15 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/>)
 
-- **GitLab ha fornito silenziosamente istruzioni nascoste agli agenti IA, indirizzandoli a un file che controlla**  
+- **GitLab ha fornito silenziosamente istruzioni nascoste agli agenti AI, indirizzandoli a un file che controlla**  
   Fonte: The Hacker News, 11 Dec 2026, 08:13:21 UTC  
   [Leggi](<https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html>)
 
-- **L'iPhone del leader dell'opposizione tailandese è stato violato con uno spyware costruito per sopravvivere ai riavvii e agli aggiornamenti iOS**  
+- **Ransomware Emperador: cosa devi sapere**  
+  Fonte: Graham Cluley, 11 Dec 2026, 07:22:31 UTC  
+  [Leggi](<https://www.fortra.com/blog/emperador-ransomware-what-you-need-to-know>)
+
+- **L'iPhone del leader dell'opposizione tailandese violato con uno spyware costruito per sopravvivere a riavvii e aggiornamenti iOS**  
   Fonte: The Hacker News, 11 Dec 2026, 07:19:57 UTC  
   [Leggi](<https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html>)
 
@@ -105,18 +137,6 @@
 - **Il server ransomware esposto rivela 238 firewall FortiGate compromessi**  
   Fonte: BleepingComputer, 10 Dec 2026, 23:15:51 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/>)
-
-- **Nuova falla PAN-OS di Palo Alto Networks attivamente presa di mira negli attacchi**  
-  Fonte: BleepingComputer, 10 Dec 2026, 22:37:40 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/>)
-
-- **Il nuovo malware TurnTag ICS ha modificato le impostazioni negli attacchi ai servizi idrici**  
-  Fonte: BleepingComputer, 10 Dec 2026, 21:38:10 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/>)
-
-- **Microsoft rilascia una patch di emergenza per il nuovo IIS zero-day sfruttato negli attacchi**  
-  Fonte: BleepingComputer, 10 Dec 2026, 20:18:19 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/>)
 
 - **Difetto critico di Fortinet che consente l'esecuzione di codice non autenticato in caso di sfruttamento attivo**  
   Fonte: The Hacker News, 10 Dec 2026, 18:44:25 UTC  
@@ -234,7 +254,7 @@
   Fonte: The Hacker News, 09 Dec 2026, 04:52:38 UTC  
   [Leggi](<https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html>)
 
-- **Microsoft corregge oltre 1.300 difetti e avverte di Exchange Zero-Day**  
+- **Microsoft corregge oltre 1.300 difetti e avverte di Exchange zero-day**  
   Fonte: Krebs on Security, 09 Dec 2026, 00:42:14 UTC  
   [Leggi](<https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/>)
 
@@ -302,29 +322,9 @@
   Fonte: The Hacker News, 07 Dec 2026, 13:44:30 UTC  
   [Leggi](<https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html>)
 
-- **TeamViewer avverte di un difetto critico CVSS 10.0 che potrebbe consentire l'esecuzione di codice in modalità remota**  
-  Fonte: The Hacker News, 07 Dec 2026, 12:56:26 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html>)
-
 - **Violazioni della privacy negli LLM**  
   Fonte: Schneier on Security, 07 Dec 2026, 12:03:20 UTC  
   [Leggi](<https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html>)
 
-- **Il primo ministro polacco afferma che il gruppo NSO aveva pieno accesso ai dati raccolti tramite lo spyware Pegasus**  
-  Fonte: The Hacker News, 07 Dec 2026, 11:39:40 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html>)
 
-- **Gli hacker patchwork prendono di mira 123 organizzazioni in campagne di spionaggio utilizzando la backdoor BADNEWS**  
-  Fonte: The Hacker News, 07 Dec 2026, 08:28:10 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/patchwork-hackers-target-123.html>)
-
-- **Nuovo Microsoft Exchange Zero-Day CVE-2026-145693 sotto attacco attivo senza patch disponibile**  
-  Fonte: The Hacker News, 07 Dec 2026, 06:16:21 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html>)
-
-- **La violazione dei dati a Woolworths potrebbe essere la più grande mai vista in Australia: sono stati esposti fino a 14 milioni di clienti**  
-  Fonte: Graham Cluley, 05 Dec 2026, 12:11:20 UTC  
-  [Leggi](<https://www.bitdefender.com/en-us/blog/hotforsecurity/data-breach-woolworths-australia-14-million-customers-exposed>)
-
-
-<!-- Ultimo aggiornamento: 2026-12-11 22:40:45 UTC -->
+<!-- Ultimo aggiornamento: 2026-12-12 21:16:46 UTC -->
