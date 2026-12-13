@@ -2,6 +2,14 @@
 
 ## Ultimi 7 giorni
 
+- **Cloudflare interromperà il suo servizio DNS 1.1.1.1 in Belgio il 2 gennaio**  
+  Fonte: BleepingComputer, 13 Dec 2026, 15:26:13 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/>)
+
+- **Gli hacker legati alla Cina utilizzano esche Flood Nepal-Tibet in una campagna di phishing che prende di mira oltre 200 persone**  
+  Fonte: The Hacker News, 13 Dec 2026, 06:14:43 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html>)
+
 - **La violazione dei dati di EVE Online svela le identità reali dei giocatori**  
   Fonte: BleepingComputer, 12 Dec 2026, 17:50:56 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/>)
@@ -34,7 +42,7 @@
   Fonte: Schneier on Security, 11 Dec 2026, 22:06:33 UTC  
   [Leggi](<https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html>)
 
-- **La violazione dei dati di Ryanair da parte del fornitore di servizi di pagamento ha un impatto su 500.000 passeggeri**  
+- **La violazione dei dati di Ryanair presso il fornitore di servizi di pagamento ha un impatto su 500.000 passeggeri**  
   Fonte: BleepingComputer, 11 Dec 2026, 20:16:48 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/>)
 
@@ -106,7 +114,7 @@
   Fonte: BleepingComputer, 11 Dec 2026, 08:23:15 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/>)
 
-- **GitLab ha fornito silenziosamente istruzioni nascoste agli agenti AI, indirizzandoli a un file che controlla**  
+- **GitLab ha fornito silenziosamente istruzioni nascoste agli agenti IA, indirizzandoli a un file che controlla**  
   Fonte: The Hacker News, 11 Dec 2026, 08:13:21 UTC  
   [Leggi](<https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html>)
 
@@ -114,7 +122,7 @@
   Fonte: Graham Cluley, 11 Dec 2026, 07:22:31 UTC  
   [Leggi](<https://www.fortra.com/blog/emperador-ransomware-what-you-need-to-know>)
 
-- **L'iPhone del leader dell'opposizione tailandese violato con uno spyware costruito per sopravvivere a riavvii e aggiornamenti iOS**  
+- **L'iPhone del leader dell'opposizione tailandese è stato violato con uno spyware costruito per sopravvivere ai riavvii e agli aggiornamenti iOS**  
   Fonte: The Hacker News, 11 Dec 2026, 07:19:57 UTC  
   [Leggi](<https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html>)
 
@@ -133,10 +141,6 @@
 - **Microsoft rilascia una patch di emergenza per un'altra vulnerabilità IIS RCE sfruttata attivamente**  
   Fonte: The Hacker News, 11 Dec 2026, 05:03:54 UTC  
   [Leggi](<https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html>)
-
-- **Il server ransomware esposto rivela 238 firewall FortiGate compromessi**  
-  Fonte: BleepingComputer, 10 Dec 2026, 23:15:51 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/>)
 
 - **Difetto critico di Fortinet che consente l'esecuzione di codice non autenticato in caso di sfruttamento attivo**  
   Fonte: The Hacker News, 10 Dec 2026, 18:44:25 UTC  
@@ -254,11 +258,11 @@
   Fonte: The Hacker News, 09 Dec 2026, 04:52:38 UTC  
   [Leggi](<https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html>)
 
-- **Microsoft corregge oltre 1.300 difetti e avverte di Exchange zero-day**  
+- **Microsoft corregge oltre 1.300 difetti e avverte di Exchange Zero-Day**  
   Fonte: Krebs on Security, 09 Dec 2026, 00:42:14 UTC  
   [Leggi](<https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/>)
 
-- **L’agenzia delle Nazioni Unite per i rifugiati chiede agli hacker di non divulgare i dati sanitari di 140.000 persone**  
+- **L'agenzia delle Nazioni Unite per i rifugiati chiede agli hacker di non divulgare i dati sanitari di 140.000 persone**  
   Fonte: Graham Cluley, 08 Dec 2026, 19:45:38 UTC  
   [Leggi](<https://www.bitdefender.com/en-us/blog/hotforsecurity/un-refugee-hackers-release-health-data-140-000-people>)
 
@@ -318,13 +322,9 @@
   Fonte: The Hacker News, 07 Dec 2026, 16:12:42 UTC  
   [Leggi](<https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html>)
 
-- **Il divario di rilevamento che gli aggressori guidati dall'intelligenza artificiale stanno sfruttando e come colmarlo**  
-  Fonte: The Hacker News, 07 Dec 2026, 13:44:30 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html>)
-
 - **Violazioni della privacy negli LLM**  
   Fonte: Schneier on Security, 07 Dec 2026, 12:03:20 UTC  
   [Leggi](<https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html>)
 
 
-<!-- Ultimo aggiornamento: 2026-12-12 21:16:46 UTC -->
+<!-- Ultimo aggiornamento: 2026-12-13 20:37:45 UTC -->
