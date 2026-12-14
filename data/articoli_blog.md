@@ -2,6 +2,106 @@
 
 ## Ultimi 7 giorni
 
+- **Gli hacker avvelenano il feed del plug-in Popup Maker nei siti Web WordPress backdoor**  
+  Fonte: BleepingComputer, 14 Dec 2026, 21:56:54 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/>)
+
+- **Il programma di installazione ufficiale di Windows Mailbird è stato compromesso per inviare malware**  
+  Fonte: BleepingComputer, 14 Dec 2026, 20:59:49 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/>)
+
+- **Difetto critico del fastcore Python senza patch 5 mesi dopo la divulgazione**  
+  Fonte: BleepingComputer, 14 Dec 2026, 19:32:22 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/>)
+
+- **Costruire per la prossima era: aggiornamenti all'informativa sulla privacy e ai contratti di abbonamento di Cloudflare**  
+  Fonte: Cloudflare Blog - Security, 14 Dec 2026, 17:16:25 UTC  
+  [Leggi](<https://blog.cloudflare.com/terms-and-privacy-policy-update/>)
+
+- **Prossimi impegni di conferenza**  
+  Fonte: Schneier on Security, 14 Dec 2026, 17:09:37 UTC  
+  [Leggi](<https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html>)
+
+- **Il difetto di Microsoft 365 consente agli aggressori di falsificare oltre 100 marchi e di ignorare l'autenticazione e-mail**  
+  Fonte: The Hacker News, 14 Dec 2026, 17:01:55 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html>)
+
+- **La polizia sequestra oltre 300 server e domini, 3 milioni di euro nella rimozione del ransomware Akira**  
+  Fonte: The Hacker News, 14 Dec 2026, 16:52:05 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html>)
+
+- **Il ransomware Akira è stato interrotto durante la rimozione globale di 300 server e domini**  
+  Fonte: BleepingComputer, 14 Dec 2026, 16:36:17 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/>)
+
+- **⚡ Riepilogo: Microsoft IIS 0-Day, spyware per iPhone, impianti di portafogli crittografici, strumenti di intelligenza artificiale falsi e altro**  
+  Fonte: The Hacker News, 14 Dec 2026, 15:37:39 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html>)
+
+- **Il backup è ora un controllo di sicurezza: costruire lo stack MSP 2027**  
+  Fonte: BleepingComputer, 14 Dec 2026, 15:01:11 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/>)
+
+- **Gli agenti di hacking dell'intelligenza artificiale possono essere deragliati da un gioco di Tetris, scoprono i ricercatori**  
+  Fonte: Graham Cluley, 14 Dec 2026, 14:16:50 UTC  
+  [Leggi](<https://www.bitdefender.com/en-us/blog/hotforsecurity/ai-hacking-agents-derailed-game-tetris>)
+
+- **La falla di Microsoft 365 ha consentito agli hacker di falsificare oltre 100 marchi nelle e-mail di phishing**  
+  Fonte: BleepingComputer, 14 Dec 2026, 14:04:56 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/>)
+
+- **I ricercatori identificano la logica di Kryptos come fornitore di zero-day utilizzati negli attacchi spyware Predator**  
+  Fonte: The Hacker News, 14 Dec 2026, 13:16:33 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html>)
+
+- **Versione ufficiale del server Zotero MCP dirottata per fornire malware per Windows e macOS**  
+  Fonte: The Hacker News, 14 Dec 2026, 13:16:08 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html>)
+
+- **Microsoft: Windows Server 2016 terminerà il supporto il mese prossimo**  
+  Fonte: BleepingComputer, 14 Dec 2026, 12:53:26 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/>)
+
+- **L'intelligenza artificiale risolve J.O.Il cifrario di Mauborgone del 1915**  
+  Fonte: Schneier on Security, 14 Dec 2026, 12:04:40 UTC  
+  [Leggi](<https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html>)
+
+- **Microsoft afferma che gli aggiornamenti di sicurezza di dicembre potrebbero non riuscire su alcuni PC**  
+  Fonte: BleepingComputer, 14 Dec 2026, 11:46:23 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/>)
+
+- **La tua pipeline CI/CD ha accesso alla produzione.Chi lo controlla?**  
+  Fonte: The Hacker News, 14 Dec 2026, 11:40:03 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html>)
+
+- **Malware trovato nei programmi di installazione ufficiali dei client di posta Mailbird e negli aggiornamenti in-app per Windows**  
+  Fonte: The Hacker News, 14 Dec 2026, 10:59:08 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html>)
+
+- **Deloitte rivela una violazione dei dati che interessa le informazioni sulle buste paga dei dipendenti**  
+  Fonte: BleepingComputer, 14 Dec 2026, 10:40:07 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/>)
+
+- **Etherscan afferma che gli aggressori hanno sfruttato i difetti di ASP.NET e IIS per violare alcuni server**  
+  Fonte: The Hacker News, 14 Dec 2026, 10:03:00 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html>)
+
+- **L'India ordina a WhatsApp, Telegram e Signal di associare gli account alle SIM da gennaio 2027**  
+  Fonte: The Hacker News, 14 Dec 2026, 09:28:23 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html>)
+
+- **Microsoft rilascia una soluzione di emergenza per i problemi Bluetooth di Windows**  
+  Fonte: BleepingComputer, 14 Dec 2026, 08:44:29 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/>)
+
+- **Gli aggressori sfruttano il bug della vite critica per installare backdoor che prendono di mira il codice Claude e il Codex**  
+  Fonte: The Hacker News, 14 Dec 2026, 07:57:25 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html>)
+
+- **Mitel rilascia lo script di rafforzamento MiCollab rivisto per i difetti sfruttati attivamente prima delle patch**  
+  Fonte: The Hacker News, 14 Dec 2026, 07:48:35 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html>)
+
 - **Cloudflare interromperà il suo servizio DNS 1.1.1.1 in Belgio il 2 gennaio**  
   Fonte: BleepingComputer, 13 Dec 2026, 15:26:13 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/>)
@@ -42,29 +142,9 @@
   Fonte: Schneier on Security, 11 Dec 2026, 22:06:33 UTC  
   [Leggi](<https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html>)
 
-- **La violazione dei dati di Ryanair presso il fornitore di servizi di pagamento ha un impatto su 500.000 passeggeri**  
+- **La violazione dei dati di Ryanair da parte del fornitore di servizi di pagamento ha un impatto su 500.000 passeggeri**  
   Fonte: BleepingComputer, 11 Dec 2026, 20:16:48 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/>)
-
-- **L'interruzione del cloud Logitech Harmony lascia i telecomandi TV inutilizzabili per giorni**  
-  Fonte: BleepingComputer, 11 Dec 2026, 19:28:28 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/>)
-
-- **Il governo ceco chiude i sistemi IT per contenere gli attacchi informatici**  
-  Fonte: BleepingComputer, 11 Dec 2026, 18:20:25 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/>)
-
-- **I difetti critici della libreria Orjson Python senza patch consentono l'esecuzione del codice**  
-  Fonte: BleepingComputer, 11 Dec 2026, 17:48:35 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/>)
-
-- **FL Studio dice agli utenti "aggiorna" per correggere il difetto di esecuzione del codice**  
-  Fonte: BleepingComputer, 11 Dec 2026, 17:30:58 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/>)
-
-- **La polizia sequestra i siti di ransomware Chaos e conferma il collegamento a BlackSuit**  
-  Fonte: BleepingComputer, 11 Dec 2026, 17:09:20 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/>)
 
 - **Gli hacker sfruttano il difetto critico di Vite per implementare Havoc tramite Shellcode nascosto nei dati chimici della batteria**  
   Fonte: The Hacker News, 11 Dec 2026, 16:41:37 UTC  
@@ -73,10 +153,6 @@
 - **Prima della scadenza: come Cloudflare sta aggiornando la crittografia del tuo dominio**  
   Fonte: Cloudflare Blog - Security, 11 Dec 2026, 15:59:41 UTC  
   [Leggi](<https://blog.cloudflare.com/pq-your-domain/>)
-
-- **Telecom è un sistema di produzione: chiudere il punto cieco della sicurezza aziendale**  
-  Fonte: BleepingComputer, 11 Dec 2026, 15:01:11 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/>)
 
 - **Gli hacker iniziano a sondare la falla di Microsoft IIS2Bleed mentre gli attacchi NemesIIS colpiscono oltre 3.200 server**  
   Fonte: The Hacker News, 11 Dec 2026, 13:37:18 UTC  
@@ -98,21 +174,9 @@
   Fonte: The Hacker News, 11 Dec 2026, 12:00:03 UTC  
   [Leggi](<https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html>)
 
-- **GitHub afferma che gli hacker hanno violato 4.300 repository interni nell'incidente di maggio**  
-  Fonte: BleepingComputer, 11 Dec 2026, 10:58:58 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/>)
-
-- **F5 avverte di BIG-IP APM, zero-day di sicurezza AI sfruttati negli attacchi**  
-  Fonte: BleepingComputer, 11 Dec 2026, 09:34:17 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/>)
-
 - **SharePoint 0-Day sfruttato 2 mesi di pre-patch, NetScaler colpito con bootkit resistente al firmware**  
   Fonte: The Hacker News, 11 Dec 2026, 09:19:37 UTC  
   [Leggi](<https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html>)
-
-- **Microsoft conferma i problemi di Windows Hello dopo gli aggiornamenti di dicembre**  
-  Fonte: BleepingComputer, 11 Dec 2026, 08:23:15 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/>)
 
 - **GitLab ha fornito silenziosamente istruzioni nascoste agli agenti IA, indirizzandoli a un file che controlla**  
   Fonte: The Hacker News, 11 Dec 2026, 08:13:21 UTC  
@@ -129,10 +193,6 @@
 - **Citrix corregge sei difetti critici di NetScaler che potrebbero consentire il bypass dell'RCE e dell'autenticazione**  
   Fonte: The Hacker News, 11 Dec 2026, 07:06:30 UTC  
   [Leggi](<https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html>)
-
-- **Secondo quanto riferito, gli hacker violano il Cyber ​​Command degli Stati Uniti e prendono di mira il Pentagono**  
-  Fonte: BleepingComputer, 11 Dec 2026, 07:04:46 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/>)
 
 - **Gli hacker utilizzano un'estensione Chrome dannosa per dirottare i trasferimenti bancari e nascondere le frodi nei pagamenti**  
   Fonte: The Hacker News, 11 Dec 2026, 06:35:13 UTC  
@@ -214,7 +274,7 @@
   Fonte: The Hacker News, 09 Dec 2026, 14:54:01 UTC  
   [Leggi](<https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html>)
 
-- **Il nuovo malware TURNTAG altera le impostazioni di allarme e di sicurezza sui PLC Rockwell esposti a Internet**  
+- **Il nuovo malware TURNTAG altera le impostazioni di allarme e sicurezza sui PLC Rockwell esposti a Internet**  
   Fonte: The Hacker News, 09 Dec 2026, 14:27:04 UTC  
   [Leggi](<https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html>)
 
@@ -262,69 +322,21 @@
   Fonte: Krebs on Security, 09 Dec 2026, 00:42:14 UTC  
   [Leggi](<https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/>)
 
-- **L'agenzia delle Nazioni Unite per i rifugiati chiede agli hacker di non divulgare i dati sanitari di 140.000 persone**  
+- **L’agenzia delle Nazioni Unite per i rifugiati chiede agli hacker di non divulgare i dati sanitari di 140.000 persone**  
   Fonte: Graham Cluley, 08 Dec 2026, 19:45:38 UTC  
   [Leggi](<https://www.bitdefender.com/en-us/blog/hotforsecurity/un-refugee-hackers-release-health-data-140-000-people>)
-
-- **531 siti web tentano di indurre gli agenti di codifica AI a consegnare interi repository Git**  
-  Fonte: The Hacker News, 08 Dec 2026, 16:41:03 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html>)
-
-- **Fortra revoca tutte le attuali chiavi di licenza Cobalt Strike dopo la segnalazione di un attacco informatico basato sull'intelligenza artificiale**  
-  Fonte: The Hacker News, 08 Dec 2026, 13:31:48 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html>)
-
-- **Il provider di infrastrutture cloud Latitude spegne le VM e sollecita la rotazione delle credenziali dopo un incidente di sicurezza**  
-  Fonte: The Hacker News, 08 Dec 2026, 12:50:20 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html>)
 
 - **Cosa sa Apple dei suoi utenti**  
   Fonte: Schneier on Security, 08 Dec 2026, 12:07:27 UTC  
   [Leggi](<https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html>)
 
-- **5 attacchi AI del 2026: cosa testare subito sul tuo sito web**  
-  Fonte: The Hacker News, 08 Dec 2026, 11:39:46 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html>)
-
-- **Linux emette oltre 2.300 notifiche CVE in 2 settimane, incluso un difetto di dirottamento della porta TCP vecchio di 9 anni**  
-  Fonte: The Hacker News, 08 Dec 2026, 11:20:18 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html>)
-
 - **Un gruppo di hacker iraniano mostra minacce di bombe sui tablet dei detenuti statunitensi**  
   Fonte: Graham Cluley, 08 Dec 2026, 11:18:25 UTC  
   [Leggi](<https://www.bitdefender.com/en-us/blog/hotforsecurity/iranian-hacking-group-bomb-threats-us-jail>)
-
-- **Google rilascia Android 18 Beta 1 con protezioni dagli attacchi NFC Relay e codec PNG Rust**  
-  Fonte: The Hacker News, 08 Dec 2026, 10:49:13 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html>)
-
-- **HashiCorp esorta gli utenti a sospendere gli aggiornamenti automatizzati di Terraform e Vault dopo l'attacco CI**  
-  Fonte: The Hacker News, 08 Dec 2026, 08:48:17 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html>)
-
-- **WhatsApp implementa il rilevamento delle truffe sul dispositivo preservando la crittografia end-to-end**  
-  Fonte: The Hacker News, 08 Dec 2026, 07:44:42 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html>)
 
 - **Aggiornamento settimanale 533: La violazione della LifeStance**  
   Fonte: Troy Hunt, 08 Dec 2026, 07:33:31 UTC  
   [Leggi](<https://www.troyhunt.com/weekly-update-533/>)
 
-- **CISA mette in guardia contro difetti critici di Microsoft Exchange che gli hacker stanno sfruttando per prendere di mira gli account di posta elettronica**  
-  Fonte: The Hacker News, 08 Dec 2026, 06:10:57 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html>)
 
-- **Un hacker assistito dall'intelligenza artificiale viola i server Apereo CAS e ruba circa 9.000 segreti MFA**  
-  Fonte: The Hacker News, 07 Dec 2026, 17:50:04 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html>)
-
-- **⚡ Riepilogo: Exchange 0-Day, kit di exploit per iPhone, attacchi basati sull'intelligenza artificiale, server MCP falsi e altro ancora**  
-  Fonte: The Hacker News, 07 Dec 2026, 16:12:42 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html>)
-
-- **Violazioni della privacy negli LLM**  
-  Fonte: Schneier on Security, 07 Dec 2026, 12:03:20 UTC  
-  [Leggi](<https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html>)
-
-
-<!-- Ultimo aggiornamento: 2026-12-13 20:37:45 UTC -->
+<!-- Ultimo aggiornamento: 2026-12-14 23:55:18 UTC -->
