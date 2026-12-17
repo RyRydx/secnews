@@ -2,9 +2,97 @@
 
 ## Ultimi 7 giorni
 
+- **Microsoft: la falla di Windows IIS2Bleed ora viene sfruttata negli attacchi**  
+  Fonte: BleepingComputer, 17 Dec 2026, 11:19:46 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/>)
+
+- **Il nuovo malware Android GhostBroker utilizza 133 exploit per eseguire il root dei dispositivi**  
+  Fonte: BleepingComputer, 17 Dec 2026, 10:00:00 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/>)
+
+- **A me, ai miei amministratori PHP!Preparati per una release di sicurezza critica in arrivo il 17 dicembre**  
+  Fonte: The Hacker News, 17 Dec 2026, 08:47:35 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html>)
+
+- **Gli hacker sfruttano il difetto critico del Barracuda per dirottare i gateway di sicurezza della posta elettronica e cancellare i registri**  
+  Fonte: The Hacker News, 17 Dec 2026, 08:36:28 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html>)
+
+- **Il sospetto gruppo di hack-for-hire prende di mira i settori strategici del Golfo con phishing mirato di credenziali**  
+  Fonte: The Hacker News, 17 Dec 2026, 08:30:11 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html>)
+
+- **Gli hacker violano il sistema di allarme di emergenza del Dipartimento di Giustizia degli Stati Uniti utilizzando strumenti di attacco assistiti dall'intelligenza artificiale**  
+  Fonte: The Hacker News, 17 Dec 2026, 08:01:26 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html>)
+
+- **Smashing Security podcast n. 497: come Tetris e Frogger possono rallentare un hacker AI**  
+  Fonte: Graham Cluley, 17 Dec 2026, 07:27:23 UTC  
+  [Leggi](<https://grahamcluley.com/smashing-security-podcast-497/>)
+
+- **Drupal avverte di un difetto critico JSON:API attivamente sfruttato che può esporre dati riservati**  
+  Fonte: The Hacker News, 17 Dec 2026, 07:14:15 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html>)
+
+- **Gli hacker sfruttano il difetto critico di FortiWeb per installare backdoor amministrative che sopravvivono alle patch**  
+  Fonte: The Hacker News, 17 Dec 2026, 05:16:22 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html>)
+
+- **Il Dipartimento di Giustizia degli Stati Uniti conferma l'attacco informatico nel mezzo dell'ondata di hacking dell'intelligenza artificiale**  
+  Fonte: BleepingComputer, 17 Dec 2026, 01:34:34 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/>)
+
+- **L'orologiaio di lusso OMEGA rivela una violazione dei dati che colpisce i clienti**  
+  Fonte: BleepingComputer, 16 Dec 2026, 22:32:21 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/>)
+
+- **La violazione dei dati di Hostelworld espone le prenotazioni degli ospiti e i dettagli di contatto**  
+  Fonte: BleepingComputer, 16 Dec 2026, 21:37:40 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/>)
+
+- **Il servizio di prenotazione dei pasti Resy è stato disattivato dopo un incidente di sicurezza**  
+  Fonte: BleepingComputer, 16 Dec 2026, 20:46:03 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/>)
+
+- **Gli hacker sfruttano la falla critica di FortiWeb per creare account amministratori non autorizzati**  
+  Fonte: BleepingComputer, 16 Dec 2026, 20:42:34 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/>)
+
+- **Il nuovo exploit Linux "Dirty Wrap" consente agli utenti non privilegiati di ottenere il root nelle principali distribuzioni**  
+  Fonte: The Hacker News, 16 Dec 2026, 19:26:51 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html>)
+
+- **Cisco avverte della massima gravità ASA, falla del firewall FTD sfruttata negli attacchi**  
+  Fonte: BleepingComputer, 16 Dec 2026, 19:04:36 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/>)
+
+- **Cisco rivela un difetto RCE VPN CVSS 10.0 attivamente sfruttato nei firewall ASA e FTD**  
+  Fonte: The Hacker News, 16 Dec 2026, 18:49:03 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html>)
+
+- **Una falla del database Oracle24Shell vecchia di 24 anni consente agli hacker remoti di eseguire comandi**  
+  Fonte: BleepingComputer, 16 Dec 2026, 18:15:05 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/>)
+
+- **La Germania invia avvisi di sicurezza ai dispositivi Android infetti da Keenadu utilizzando la stessa backdoor**  
+  Fonte: The Hacker News, 16 Dec 2026, 17:00:55 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html>)
+
+- **Gli hacker violano i sistemi CI del linguaggio di programmazione Julia, rubano chiavi AWS e token PyPI**  
+  Fonte: The Hacker News, 16 Dec 2026, 16:56:17 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/hackers-breach-julia-programming.html>)
+
+- **Il pulitore dati UEFI RandReaper si pone come Windows CHKDSK durante la cancellazione delle unità**  
+  Fonte: BleepingComputer, 16 Dec 2026, 16:46:07 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/>)
+
 - **CISA avverte di una falla critica di VMware vCenter Server sfruttata negli attacchi**  
   Fonte: BleepingComputer, 16 Dec 2026, 15:28:51 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/>)
+
+- **La nuova backdoor Pendlock Rust viene eseguita solo su computer approvati dagli aggressori per eludere il rilevamento**  
+  Fonte: The Hacker News, 16 Dec 2026, 15:16:11 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html>)
 
 - **La vera sfida non è la scadenza;È conoscere la tua esposizione**  
   Fonte: BleepingComputer, 16 Dec 2026, 15:00:10 UTC  
@@ -50,14 +138,6 @@
   Fonte: BleepingComputer, 16 Dec 2026, 09:34:00 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/>)
 
-- **CISA: bande di ransomware ora sfruttano il difetto di bypass dell'autenticazione VMware**  
-  Fonte: BleepingComputer, 16 Dec 2026, 08:29:14 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/>)
-
-- **Il gigante assicurativo MetLife rivela la violazione dei portali dei benefici dei gruppi**  
-  Fonte: BleepingComputer, 16 Dec 2026, 07:19:18 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/>)
-
 - **Il nuovo RandReaper UEFI Wiper prende di mira un'azienda israeliana legata alla difesa per distruggere i dati del disco**  
   Fonte: The Hacker News, 16 Dec 2026, 07:14:09 UTC  
   [Leggi](<https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html>)
@@ -74,21 +154,9 @@
   Fonte: Krebs on Security, 16 Dec 2026, 03:00:29 UTC  
   [Leggi](<https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/>)
 
-- **Gli hacker violano il gateway di pagamento Redsys, 500.000 carte di credito esposte**  
-  Fonte: BleepingComputer, 15 Dec 2026, 20:53:52 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/>)
-
-- **Un attacco basato sull'intelligenza artificiale ha violato gli aggiornamenti di DEUTZ SerDia per spingere l'infostealer**  
-  Fonte: BleepingComputer, 15 Dec 2026, 20:00:03 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/>)
-
 - **L'attacco alla catena di fornitura di Bex scarica i segreti della produzione nei registri delle azioni pubbliche di GitHub**  
   Fonte: The Hacker News, 15 Dec 2026, 16:22:43 UTC  
   [Leggi](<https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html>)
-
-- **Il kit di phishing dirotta 2.800 account Microsoft 365 con attacchi automatizzati**  
-  Fonte: BleepingComputer, 15 Dec 2026, 16:18:25 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/>)
 
 - **Firme difettose hanno permesso ai ricercatori di recuperare 678 chiavi private di Bitcoin che contenevano 103 BTC**  
   Fonte: The Hacker News, 15 Dec 2026, 16:10:25 UTC  
@@ -97,14 +165,6 @@
 - **Presentazione di Pwned Rewind: la cronologia delle violazioni dei dati in revisione**  
   Fonte: Troy Hunt, 15 Dec 2026, 16:05:21 UTC  
   [Leggi](<https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/>)
-
-- **Trend Micro rivela la violazione dei dati dopo gli attacchi NemesIIS**  
-  Fonte: BleepingComputer, 15 Dec 2026, 16:00:30 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/>)
-
-- **Sicurezza nel cloud: le credenziali possono essere ruotate, ma la fiducia no**  
-  Fonte: BleepingComputer, 15 Dec 2026, 15:01:11 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/>)
 
 - **Apple iOS 27.3 ripristina il bug di inoltro privato di iCloud che espone indirizzi IP reali**  
   Fonte: The Hacker News, 15 Dec 2026, 14:27:17 UTC  
@@ -126,25 +186,13 @@
   Fonte: Schneier on Security, 15 Dec 2026, 12:03:49 UTC  
   [Leggi](<https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html>)
 
-- **Woolworths segnala una perdita di vendite di 180 milioni di dollari a causa degli attacchi informatici**  
-  Fonte: BleepingComputer, 15 Dec 2026, 11:14:19 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/>)
-
 - **Sicurezza degli sviluppatori cittadini: perché ogni sviluppatore ha bisogno di protezioni man mano che il livello delle credenziali si espande**  
   Fonte: The Hacker News, 15 Dec 2026, 11:00:00 UTC  
   [Leggi](<https://thehackernews.com/2026/12/citizen-developer-security-why-every.html>)
 
-- **Microsoft avverte di blocchi e problemi di prestazioni sui PC senza TPM**  
-  Fonte: BleepingComputer, 15 Dec 2026, 09:54:27 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/>)
-
 - **Un worm a diffusione automatica sfrutta un difetto critico di ASP.NET RCE per infettare i server Microsoft IIS**  
   Fonte: The Hacker News, 15 Dec 2026, 09:27:30 UTC  
   [Leggi](<https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html>)
-
-- **Gli hacker automatizzano lo sfruttamento di NemesIIS con malware in grado di diffondersi autonomamente**  
-  Fonte: BleepingComputer, 15 Dec 2026, 08:55:30 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/>)
 
 - **19 estensioni dannose di Firefox prendono di mira password, cookie e codici monouso di servizi bancari aziendali**  
   Fonte: The Hacker News, 15 Dec 2026, 08:46:42 UTC  
@@ -206,7 +254,7 @@
   Fonte: The Hacker News, 14 Dec 2026, 07:57:25 UTC  
   [Leggi](<https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html>)
 
-- **Mitel rilascia lo script di rafforzamento MiCollab rivisto per i difetti sfruttati attivamente prima delle patch**  
+- **Mitel pubblica lo script di rafforzamento MiCollab rivisto per i difetti sfruttati attivamente prima delle patch**  
   Fonte: The Hacker News, 14 Dec 2026, 07:48:35 UTC  
   [Leggi](<https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html>)
 
@@ -266,7 +314,7 @@
   Fonte: The Hacker News, 11 Dec 2026, 09:19:37 UTC  
   [Leggi](<https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html>)
 
-- **GitLab ha fornito silenziosamente istruzioni nascoste agli agenti AI, indirizzandoli a un file che controlla**  
+- **GitLab ha fornito silenziosamente istruzioni nascoste agli agenti IA, indirizzandoli a un file che controlla**  
   Fonte: The Hacker News, 11 Dec 2026, 08:13:21 UTC  
   [Leggi](<https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html>)
 
@@ -274,7 +322,7 @@
   Fonte: Graham Cluley, 11 Dec 2026, 07:22:31 UTC  
   [Leggi](<https://www.fortra.com/blog/emperador-ransomware-what-you-need-to-know>)
 
-- **L'iPhone del leader dell'opposizione tailandese è stato violato con uno spyware costruito per sopravvivere ai riavvii e agli aggiornamenti iOS**  
+- **L'iPhone del leader dell'opposizione tailandese violato con uno spyware costruito per sopravvivere a riavvii e aggiornamenti iOS**  
   Fonte: The Hacker News, 11 Dec 2026, 07:19:57 UTC  
   [Leggi](<https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html>)
 
@@ -282,65 +330,5 @@
   Fonte: The Hacker News, 11 Dec 2026, 07:06:30 UTC  
   [Leggi](<https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html>)
 
-- **Gli hacker utilizzano un'estensione Chrome dannosa per dirottare i trasferimenti bancari e nascondere le frodi nei pagamenti**  
-  Fonte: The Hacker News, 11 Dec 2026, 06:35:13 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html>)
 
-- **Microsoft rilascia una patch di emergenza per un'altra vulnerabilità IIS RCE sfruttata attivamente**  
-  Fonte: The Hacker News, 11 Dec 2026, 05:03:54 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html>)
-
-- **Difetto critico di Fortinet che consente l'esecuzione di codice non autenticato in caso di sfruttamento attivo**  
-  Fonte: The Hacker News, 10 Dec 2026, 18:44:25 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html>)
-
-- **Palo Alto Networks avverte dello sfruttamento di una falla SAML PAN-OS che può disturbare i firewall**  
-  Fonte: The Hacker News, 10 Dec 2026, 18:18:28 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html>)
-
-- **ThreatsDay: NVIDIA Zero-Click RCE, ritorno delle backdoor Linux, driver anti-virus e altre 18 storie**  
-  Fonte: The Hacker News, 10 Dec 2026, 18:07:02 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html>)
-
-- **La libreria Python con 238 milioni di download mensili presenta difetti di esecuzione del codice senza patch**  
-  Fonte: The Hacker News, 10 Dec 2026, 17:43:18 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html>)
-
-- **Due nuovi bug TCP/IP di Linux forniscono un account root con privilegi bassi senza uno spazio dei nomi utente**  
-  Fonte: The Hacker News, 10 Dec 2026, 16:23:21 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html>)
-
-- **Difetto critico ASP.NET NemesIIS sotto sfruttamento di massa, che colpisce oltre 2.200 host**  
-  Fonte: The Hacker News, 10 Dec 2026, 14:00:57 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html>)
-
-- **Character.ai vuole vendere i suoi dati personali**  
-  Fonte: Schneier on Security, 10 Dec 2026, 12:03:43 UTC  
-  [Leggi](<https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html>)
-
-- **Il toolkit dell'hacker è già presente sui tuoi endpoint: questo webinar mostra come individuarlo**  
-  Fonte: The Hacker News, 10 Dec 2026, 11:19:29 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html>)
-
-- **Podcast n. 496 di Smashing Security: Un produttore di router ha appena derubato i propri clienti?**  
-  Fonte: Graham Cluley, 10 Dec 2026, 11:01:57 UTC  
-  [Leggi](<https://grahamcluley.com/smashing-security-podcast-496/>)
-
-- **Gli hacker trasformano l'agente di codifica AI OpenCode in uno strumento di attacco utilizzando CAPTCHA falsi**  
-  Fonte: The Hacker News, 10 Dec 2026, 10:45:54 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html>)
-
-- **Ritiro forzato della versione 1.1.1.1 di Cloudflare dal Belgio**  
-  Fonte: Cloudflare Blog - Security, 10 Dec 2026, 10:00:00 UTC  
-  [Leggi](<https://blog.cloudflare.com/1111-withdrawal-from-belgium/>)
-
-- **Apache risolve un difetto critico HTTP/2 che potrebbe consentire l'RCE sui server che utilizzano ricerche DNS inverse**  
-  Fonte: The Hacker News, 10 Dec 2026, 07:27:01 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html>)
-
-- **Open-sourcing della nuova competenza di controllo della sicurezza: costruita sui bug che abbiamo trovato e su quelli che abbiamo trascurato**  
-  Fonte: Cloudflare Blog - Security, 09 Dec 2026, 20:27:24 UTC  
-  [Leggi](<https://blog.cloudflare.com/new-security-audit-skill/>)
-
-
-<!-- Ultimo aggiornamento: 2026-12-16 16:30:17 UTC -->
+<!-- Ultimo aggiornamento: 2026-12-17 12:05:47 UTC -->
