@@ -2,6 +2,70 @@
 
 ## Ultimi 7 giorni
 
+- **Google trova un nuovo modo per innescare un difetto critico del kernel Linux senza Multipath TCP**  
+  Fonte: The Hacker News, 19 Dec 2026, 07:23:54 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html>)
+
+- **Cinque false app Meta Muse sull'App Store di Apple dirottano gli account Facebook nonostante la 2FA**  
+  Fonte: The Hacker News, 19 Dec 2026, 06:57:04 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html>)
+
+- **Gli hacker sfruttano due difetti del plugin Acronis Backup che minacciano i server hosting Linux**  
+  Fonte: The Hacker News, 19 Dec 2026, 06:49:06 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html>)
+
+- **La violazione di Quest Diagnostics espone i dati sanitari di 2,45 milioni di pazienti**  
+  Fonte: BleepingComputer, 18 Dec 2026, 22:41:27 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/>)
+
+- **Blogging di calamari del venerdì: due ore di calamari**  
+  Fonte: Schneier on Security, 18 Dec 2026, 22:03:46 UTC  
+  [Leggi](<https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html>)
+
+- **FreshBooks mette offline la piattaforma di contabilità dopo una minaccia alla sicurezza**  
+  Fonte: BleepingComputer, 18 Dec 2026, 21:11:31 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/>)
+
+- **I giganti polacchi dell’energia colpiti da attacchi informatici che interrompono le vendite delle stazioni di servizio**  
+  Fonte: BleepingComputer, 18 Dec 2026, 20:12:09 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/>)
+
+- **L'attacco del canale laterale potrebbe far trapelare i dati del vault 1Password verso qualsiasi sito**  
+  Fonte: BleepingComputer, 18 Dec 2026, 19:54:51 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/>)
+
+- **Hostelworld ammette una violazione dopo che gli ospiti sono stati colpiti dalla truffa delle prenotazioni WhatsApp**  
+  Fonte: Graham Cluley, 18 Dec 2026, 18:30:02 UTC  
+  [Leggi](<https://www.bitdefender.com/en-us/blog/hotforsecurity/hostelworld-breach-whatsapp-booking-scam>)
+
+- **Nuova backdoor SUOMIRAT basata su Rust con funzionalità di worming implementate tramite attacchi ClickFix**  
+  Fonte: The Hacker News, 18 Dec 2026, 17:45:31 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html>)
+
+- **Gli hacker sfruttano otto difetti di Mitel MiCollab e MiVoice, inclusi bug RCE critici**  
+  Fonte: The Hacker News, 18 Dec 2026, 17:44:35 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html>)
+
+- **I chatbot sono la tua prima linea e il tuo rischio più grande**  
+  Fonte: BleepingComputer, 18 Dec 2026, 15:00:10 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/>)
+
+- **Difetti critici del proxy LiteLLM consentono il controllo dell'amministratore e il furto delle chiavi API del provider AI**  
+  Fonte: The Hacker News, 18 Dec 2026, 12:02:23 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html>)
+
+- **AI utilizzata per recuperare documenti distrutti**  
+  Fonte: Schneier on Security, 18 Dec 2026, 12:01:55 UTC  
+  [Leggi](<https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html>)
+
+- **Presunti hacker iraniani utilizzano falsi siti di notizie del Consiglio Atlantico e della CBS per fornire backdoor**  
+  Fonte: The Hacker News, 18 Dec 2026, 11:37:38 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html>)
+
+- **Come dimostrare che i tuoi guardrail AI fermano gli attacchi reali**  
+  Fonte: The Hacker News, 18 Dec 2026, 11:25:19 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html>)
+
 - **Nuova vulnerabilità ESG di Barracuda sfruttata negli attacchi zero-day**  
   Fonte: BleepingComputer, 18 Dec 2026, 11:24:48 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/>)
@@ -86,10 +150,6 @@
   Fonte: The Hacker News, 17 Dec 2026, 14:49:19 UTC  
   [Leggi](<https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html>)
 
-- **Gli hacker ora sfruttano la falla di massima gravità di SAP NetWeaver negli attacchi**  
-  Fonte: BleepingComputer, 17 Dec 2026, 14:27:54 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/>)
-
 - **L'attacco generato dall'intelligenza artificiale alla crittografia di Bitcoin ed Ethereum diventa pubblico ma rimane poco pratico**  
   Fonte: The Hacker News, 17 Dec 2026, 14:24:20 UTC  
   [Leggi](<https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html>)
@@ -97,10 +157,6 @@
 - **L'exploit WeChat collegato a Candiru ha consentito l'esecuzione di codice senza clic su Android tramite richieste di amicizia**  
   Fonte: The Hacker News, 17 Dec 2026, 13:51:19 UTC  
   [Leggi](<https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html>)
-
-- **TikTok multata da 2 miliardi di dollari in Europa per design che crea dipendenza**  
-  Fonte: BleepingComputer, 17 Dec 2026, 13:24:48 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/>)
 
 - **Gli hacker abusano dei CDN di jsDelivr e Lowe's per implementare skimmer di carte di pagamento WebRTC**  
   Fonte: The Hacker News, 17 Dec 2026, 12:57:41 UTC  
@@ -110,10 +166,6 @@
   Fonte: The Hacker News, 17 Dec 2026, 12:40:00 UTC  
   [Leggi](<https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html>)
 
-- **Microsoft: gli utenti potrebbero dover reinstallare Windows per correggere gli errori di aggiornamento**  
-  Fonte: BleepingComputer, 17 Dec 2026, 12:21:42 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/>)
-
 - **Nuovi risultati crittoanalitici contro l'ECC**  
   Fonte: Schneier on Security, 17 Dec 2026, 12:06:30 UTC  
   [Leggi](<https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html>)
@@ -121,14 +173,6 @@
 - **Google accetta di registrare un accordo FTC da 1 miliardo di dollari sulle violazioni della privacy dei bambini di Gemini**  
   Fonte: The Hacker News, 17 Dec 2026, 11:30:39 UTC  
   [Leggi](<https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html>)
-
-- **Microsoft: il difetto Bleed di Windows IIS ora sfruttato negli attacchi**  
-  Fonte: BleepingComputer, 17 Dec 2026, 11:19:46 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/>)
-
-- **Il nuovo malware Android GhostBroker utilizza 133 exploit per eseguire il root dei dispositivi**  
-  Fonte: BleepingComputer, 17 Dec 2026, 10:00:00 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/>)
 
 - **A me, ai miei amministratori PHP!Preparati per una release di sicurezza critica in arrivo il 17 dicembre**  
   Fonte: The Hacker News, 17 Dec 2026, 08:47:35 UTC  
@@ -274,61 +318,13 @@
   Fonte: Schneier on Security, 14 Dec 2026, 17:09:37 UTC  
   [Leggi](<https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html>)
 
-- **Il difetto di Microsoft 365 consente agli aggressori di falsificare oltre 100 marchi e di ignorare l'autenticazione e-mail**  
-  Fonte: The Hacker News, 14 Dec 2026, 17:01:55 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html>)
-
-- **La polizia sequestra oltre 300 server e domini, 3 milioni di euro nella rimozione del ransomware Akira**  
-  Fonte: The Hacker News, 14 Dec 2026, 16:52:05 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html>)
-
-- **⚡ Riepilogo: Microsoft IIS 0-Day, spyware per iPhone, impianti di portafogli crittografici, strumenti di intelligenza artificiale falsi e altro**  
-  Fonte: The Hacker News, 14 Dec 2026, 15:37:39 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html>)
-
 - **Gli agenti di hacking dell'intelligenza artificiale possono essere deragliati da un gioco di Tetris, scoprono i ricercatori**  
   Fonte: Graham Cluley, 14 Dec 2026, 14:16:50 UTC  
   [Leggi](<https://www.bitdefender.com/en-us/blog/hotforsecurity/ai-hacking-agents-derailed-game-tetris>)
-
-- **I ricercatori identificano la logica di Kryptos come fornitore di zero-day utilizzati negli attacchi spyware Predator**  
-  Fonte: The Hacker News, 14 Dec 2026, 13:16:33 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html>)
-
-- **Versione del server Zotero MCP compromessa per distribuire malware per Windows e macOS**  
-  Fonte: The Hacker News, 14 Dec 2026, 13:16:08 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html>)
 
 - **L'intelligenza artificiale risolve J.O.Il cifrario di Mauborgone del 1915**  
   Fonte: Schneier on Security, 14 Dec 2026, 12:04:40 UTC  
   [Leggi](<https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html>)
 
-- **La tua pipeline CI/CD ha accesso alla produzione.Chi lo controlla?**  
-  Fonte: The Hacker News, 14 Dec 2026, 11:40:03 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html>)
 
-- **Malware trovato nei programmi di installazione ufficiali dei client di posta Mailbird e negli aggiornamenti in-app per Windows**  
-  Fonte: The Hacker News, 14 Dec 2026, 10:59:08 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html>)
-
-- **Etherscan afferma che gli aggressori hanno sfruttato i difetti di ASP.NET e IIS per violare alcuni server**  
-  Fonte: The Hacker News, 14 Dec 2026, 10:03:00 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html>)
-
-- **Blog sui calamari del venerdì: foto di calamari giganti dall'Oceano Antartico**  
-  Fonte: Schneier on Security, 11 Dec 2026, 22:06:33 UTC  
-  [Leggi](<https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html>)
-
-- **Prima della scadenza: come Cloudflare sta aggiornando la crittografia del tuo dominio**  
-  Fonte: Cloudflare Blog - Security, 11 Dec 2026, 15:59:41 UTC  
-  [Leggi](<https://blog.cloudflare.com/pq-your-domain/>)
-
-- **L'exchange sanzionato Cryptomus cambia marchio e abbraccia il modello botnet**  
-  Fonte: Krebs on Security, 11 Dec 2026, 13:07:34 UTC  
-  [Leggi](<https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/>)
-
-- **Rubare criptovaluta utilizzando indirizzi simili**  
-  Fonte: Schneier on Security, 11 Dec 2026, 12:04:04 UTC  
-  [Leggi](<https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html>)
-
-
-<!-- Ultimo aggiornamento: 2026-12-18 11:46:10 UTC -->
+<!-- Ultimo aggiornamento: 2026-12-19 11:14:01 UTC -->
