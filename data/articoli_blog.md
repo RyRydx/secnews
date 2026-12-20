@@ -2,6 +2,14 @@
 
 ## Ultimi 7 giorni
 
+- **Correzioni false in OpenAI Codex, Claude Code GitHub I problemi spingono malware**  
+  Fonte: BleepingComputer, 19 Dec 2026, 15:26:32 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/>)
+
+- **La violazione di Konami ha colpito fino a 2,24 milioni di account risalenti al 2003**  
+  Fonte: BleepingComputer, 19 Dec 2026, 15:17:34 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/>)
+
 - **Google trova un nuovo modo per innescare un difetto critico del kernel Linux senza Multipath TCP**  
   Fonte: The Hacker News, 19 Dec 2026, 07:23:54 UTC  
   [Leggi](<https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html>)
@@ -133,14 +141,6 @@
 - **PHP risolve due difetti RCE critici in Apache mod_php**  
   Fonte: BleepingComputer, 17 Dec 2026, 16:38:25 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/>)
-
-- **La FTC chiede a Google un risarcimento da 1 miliardo di dollari sulla privacy dei bambini Gemelli**  
-  Fonte: BleepingComputer, 17 Dec 2026, 15:29:51 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/>)
-
-- **Sfruttamento NemesIIS: dalla ricognizione al ransomware**  
-  Fonte: BleepingComputer, 17 Dec 2026, 15:01:11 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/>)
 
 - **PHP corregge 5 difetti critici, inclusi bug di esecuzione dei comandi vecchi di decenni nel suo modulo Apache**  
   Fonte: The Hacker News, 17 Dec 2026, 14:55:00 UTC  
@@ -327,4 +327,4 @@
   [Leggi](<https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html>)
 
 
-<!-- Ultimo aggiornamento: 2026-12-19 11:14:01 UTC -->
+<!-- Ultimo aggiornamento: 2026-12-20 11:23:50 UTC -->
