@@ -2,6 +2,46 @@
 
 ## Ultimi 7 giorni
 
+- **La violazione dei dati di Nestlé ha esposto le informazioni di 1 milione di account**  
+  Fonte: BleepingComputer, 21 Dec 2026, 12:56:24 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/>)
+
+- **Quasi 5.000 abilità di agenti IA falsi inondano le classifiche di skills.sh per diffondere un infostealer di Windows**  
+  Fonte: The Hacker News, 21 Dec 2026, 12:29:54 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html>)
+
+- **Gli aggressori eseguono codice dannoso nella CLI Gemini e in altre build tramite richieste pull non unite**  
+  Fonte: The Hacker News, 21 Dec 2026, 12:21:36 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html>)
+
+- **Meta Spia le conversazioni dei Muse**  
+  Fonte: Schneier on Security, 21 Dec 2026, 12:02:10 UTC  
+  [Leggi](<https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html>)
+
+- **L'operatore ferroviario europeo Eurostar rivela una violazione dei dati**  
+  Fonte: BleepingComputer, 21 Dec 2026, 11:38:02 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/>)
+
+- **Una truffa sugli investimenti diffonde il rooting Android e malware iOS che prendono di mira oltre 150 app di portafoglio crittografico**  
+  Fonte: The Hacker News, 21 Dec 2026, 11:30:25 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html>)
+
+- **La tua migrazione post-quantistica ha bisogno di cinque scadenze**  
+  Fonte: The Hacker News, 21 Dec 2026, 11:30:00 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html>)
+
+- **L'FBI denuncia una falsa società di blockchain collegata alla Corea del Nord collegata ad una rapina da 6,3 miliardi di dollari su Binance**  
+  Fonte: The Hacker News, 21 Dec 2026, 07:27:23 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html>)
+
+- **Secondo quanto riferito, il difetto critico di Keycloak è stato sfruttato per dirottare gli account**  
+  Fonte: BleepingComputer, 21 Dec 2026, 03:53:54 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/>)
+
+- **Hacker condannato per attacchi sostenuti dalla Russia al settore energetico statunitense**  
+  Fonte: BleepingComputer, 20 Dec 2026, 15:26:44 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/>)
+
 - **Correzioni false in OpenAI Codex, Claude Code GitHub I problemi spingono malware**  
   Fonte: BleepingComputer, 19 Dec 2026, 15:26:32 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/>)
@@ -42,7 +82,7 @@
   Fonte: BleepingComputer, 18 Dec 2026, 19:54:51 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/>)
 
-- **Hostelworld ammette una violazione dopo che gli ospiti sono stati colpiti dalla truffa delle prenotazioni WhatsApp**  
+- **Hostelworld ammette la violazione dopo che gli ospiti sono stati colpiti dalla truffa delle prenotazioni WhatsApp**  
   Fonte: Graham Cluley, 18 Dec 2026, 18:30:02 UTC  
   [Leggi](<https://www.bitdefender.com/en-us/blog/hotforsecurity/hostelworld-breach-whatsapp-booking-scam>)
 
@@ -118,29 +158,13 @@
   Fonte: The Hacker News, 18 Dec 2026, 05:18:19 UTC  
   [Leggi](<https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html>)
 
-- **Booking.com avverte di una violazione da parte di terzi che espone i dati di verifica dell'identità**  
-  Fonte: BleepingComputer, 17 Dec 2026, 20:19:23 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/>)
-
 - **Il difetto critico Node.js 26 JSON.parse potrebbe consentire l'esecuzione di codice remoto non autenticato**  
   Fonte: The Hacker News, 17 Dec 2026, 19:48:21 UTC  
   [Leggi](<https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html>)
 
-- **Redis subisce una violazione della sicurezza che espone i backup dei database dei clienti**  
-  Fonte: BleepingComputer, 17 Dec 2026, 19:24:00 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/>)
-
-- **ThreatsDay: compromissione dell'account in 18 secondi, attacchi bancari basati sull'intelligenza artificiale, oltre 100 difetti critici e altre 17 storie**  
+- **ThreatsDay: compromissione dell'account in 18 secondi, attacchi informatici alle banche basati sull'intelligenza artificiale, oltre 100 difetti critici e altre 17 storie**  
   Fonte: The Hacker News, 17 Dec 2026, 18:55:47 UTC  
   [Leggi](<https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html>)
-
-- **La Germania invia avvisi sui dispositivi Android alle vittime del malware Keenadu**  
-  Fonte: BleepingComputer, 17 Dec 2026, 17:32:37 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/>)
-
-- **PHP risolve due difetti RCE critici in Apache mod_php**  
-  Fonte: BleepingComputer, 17 Dec 2026, 16:38:25 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/>)
 
 - **PHP corregge 5 difetti critici, inclusi bug di esecuzione dei comandi vecchi di decenni nel suo modulo Apache**  
   Fonte: The Hacker News, 17 Dec 2026, 14:55:00 UTC  
@@ -174,7 +198,7 @@
   Fonte: The Hacker News, 17 Dec 2026, 11:30:39 UTC  
   [Leggi](<https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html>)
 
-- **A me, ai miei amministratori PHP!Preparati per una release di sicurezza critica in arrivo il 17 dicembre**  
+- **A me, i miei amministratori PHP!Preparati per una release di sicurezza critica in arrivo il 17 dicembre**  
   Fonte: The Hacker News, 17 Dec 2026, 08:47:35 UTC  
   [Leggi](<https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html>)
 
@@ -286,29 +310,9 @@
   Fonte: Troy Hunt, 15 Dec 2026, 13:15:56 UTC  
   [Leggi](<https://www.troyhunt.com/weekly-update-534/>)
 
-- **Tendenze delle minacce informatiche per il 2026 Nessun SOC può permettersi di ignorare nel 2027**  
-  Fonte: The Hacker News, 15 Dec 2026, 12:40:00 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html>)
-
-- **Un sospetto agente AI sfrutta un difetto critico di Citrix NetScaler e ruba le configurazioni in un attacco di sei ore**  
-  Fonte: The Hacker News, 15 Dec 2026, 12:35:00 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html>)
-
 - **L'intelligenza artificiale recupera la digitazione dall'audio**  
   Fonte: Schneier on Security, 15 Dec 2026, 12:03:49 UTC  
   [Leggi](<https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html>)
-
-- **Sicurezza degli sviluppatori cittadini: perché ogni sviluppatore ha bisogno di protezioni man mano che il livello delle credenziali si espande**  
-  Fonte: The Hacker News, 15 Dec 2026, 11:00:00 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/citizen-developer-security-why-every.html>)
-
-- **Un worm a diffusione automatica sfrutta un difetto critico di ASP.NET RCE per infettare i server Microsoft IIS**  
-  Fonte: The Hacker News, 15 Dec 2026, 09:27:30 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html>)
-
-- **19 estensioni dannose di Firefox prendono di mira password, cookie e codici monouso di servizi bancari aziendali**  
-  Fonte: The Hacker News, 15 Dec 2026, 08:46:42 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html>)
 
 - **Costruire per la prossima era: aggiornamenti all'informativa sulla privacy e ai contratti di abbonamento di Cloudflare**  
   Fonte: Cloudflare Blog - Security, 14 Dec 2026, 17:16:25 UTC  
@@ -322,9 +326,5 @@
   Fonte: Graham Cluley, 14 Dec 2026, 14:16:50 UTC  
   [Leggi](<https://www.bitdefender.com/en-us/blog/hotforsecurity/ai-hacking-agents-derailed-game-tetris>)
 
-- **L'intelligenza artificiale risolve J.O.Il cifrario di Mauborgone del 1915**  
-  Fonte: Schneier on Security, 14 Dec 2026, 12:04:40 UTC  
-  [Leggi](<https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html>)
 
-
-<!-- Ultimo aggiornamento: 2026-12-20 11:23:50 UTC -->
+<!-- Ultimo aggiornamento: 2026-12-21 13:50:25 UTC -->
