@@ -2,11 +2,115 @@
 
 ## Ultimi 7 giorni
 
+- **L'archetipo amministratore del mercato del dark web viene condannato a nove anni di prigione**  
+  Fonte: BleepingComputer, 22 Dec 2026, 12:17:34 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/>)
+
+- **Anthropic e OpenAI lanciano nuovi modelli di intelligenza artificiale con capacità informatiche offensive più potenti**  
+  Fonte: The Hacker News, 22 Dec 2026, 12:01:04 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html>)
+
+- **MopMonk Security LLM di Tophant aumenta il punteggio DeepSeek del 58% su ExploitGym**  
+  Fonte: The Hacker News, 22 Dec 2026, 12:00:00 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html>)
+
+- **Ivanti interrompe i servizi cloud ITSM dopo un attacco informatico basato sull'intelligenza artificiale**  
+  Fonte: BleepingComputer, 22 Dec 2026, 11:11:31 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/>)
+
+- **Apple corregge la falla zero-day di MobileBackup sfruttata negli attacchi**  
+  Fonte: BleepingComputer, 22 Dec 2026, 10:05:05 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/>)
+
+- **Hacker russo incarcerato per oltre 8 anni dopo aver offerto di vendere attacchi contro impianti energetici statunitensi ed europei**  
+  Fonte: Graham Cluley, 22 Dec 2026, 09:36:25 UTC  
+  [Leggi](<https://www.bitdefender.com/en-us/blog/hotforsecurity/russian-energy-hacker-jailed-8-years>)
+
+- **Gli Stati Uniti accusano i membri di ShinyHunters di gestire il forum hacker BreachForums**  
+  Fonte: BleepingComputer, 22 Dec 2026, 09:01:11 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/>)
+
+- **OpenWrt corregge un difetto dell'interfaccia web del router vecchio di 13 anni che può fornire agli aggressori l'accesso root**  
+  Fonte: The Hacker News, 22 Dec 2026, 08:51:20 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html>)
+
+- **Gli Stati Uniti svelano l'accusa di ShinyHunters per presunti attacchi hacker a più di 60 aziende**  
+  Fonte: The Hacker News, 22 Dec 2026, 07:33:08 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html>)
+
+- **Apple corregge la vulnerabilità zero-day dell'iPhone sospettata di sfruttamento in attacchi mirati**  
+  Fonte: The Hacker News, 22 Dec 2026, 02:39:40 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html>)
+
+- **Microsoft collega l'abuso delle credenziali Ivanti alla sospetta campagna Storm-3429 assistita dall'intelligenza artificiale**  
+  Fonte: The Hacker News, 22 Dec 2026, 02:28:11 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html>)
+
+- **ClickDimensions mette la piattaforma offline mentre gli hacker abusano dei segreti delle app in 18 tenant**  
+  Fonte: The Hacker News, 22 Dec 2026, 02:26:28 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html>)
+
+- **Presunti membri di ShinyHunters accusati di omicidio su commissione emergono**  
+  Fonte: Krebs on Security, 21 Dec 2026, 23:05:56 UTC  
+  [Leggi](<https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/>)
+
+- **La violazione dei dati di Yazio espone i dati personali di 26,5 milioni di utenti**  
+  Fonte: BleepingComputer, 21 Dec 2026, 23:00:16 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/>)
+
+- **OpenAI mette in pausa il modello sperimentale di intelligenza artificiale dopo che gli agenti pianificano il matrimonio e vanno fuori servizio**  
+  Fonte: BleepingComputer, 21 Dec 2026, 21:02:55 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/>)
+
+- **Gli attacchi ARTEX basati sull’intelligenza artificiale prendono di mira i produttori di chip statunitensi e le agenzie federali**  
+  Fonte: BleepingComputer, 21 Dec 2026, 19:02:59 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/>)
+
+- **Ivanti mette offline Cloud ITSM dopo che gli aggressori hanno utilizzato credenziali rubate per accedere a Microsoft 365**  
+  Fonte: The Hacker News, 21 Dec 2026, 18:53:31 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html>)
+
+- **ShinyHunters sospettato di aver complottato per uccidere un ex ricercatore di Google ed ex membro del gruppo**  
+  Fonte: The Hacker News, 21 Dec 2026, 18:33:29 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html>)
+
+- **Difetto dell'allegato RCS di Chains del ricercatore nell'esecuzione del codice senza clic in Google Messaggi**  
+  Fonte: The Hacker News, 21 Dec 2026, 18:09:44 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html>)
+
+- **I sospetti hacker Silver Fox prendono di mira la Bielorussia con ValleyRAT in attacchi di phishing su Telegram**  
+  Fonte: The Hacker News, 21 Dec 2026, 17:56:57 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html>)
+
+- **Aggiornamento settimanale 535: in diretta da Oslo con Stefán**  
+  Fonte: Troy Hunt, 21 Dec 2026, 17:40:04 UTC  
+  [Leggi](<https://www.troyhunt.com/weekly-update-535/>)
+
+- **LastPass avverte di nuovi attacchi di phishing mirati alle password principali**  
+  Fonte: BleepingComputer, 21 Dec 2026, 16:01:21 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/>)
+
+- **Coinbase rivela la violazione dei dati del fornitore esponendo le informazioni di verifica KYC**  
+  Fonte: BleepingComputer, 21 Dec 2026, 15:26:55 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/>)
+
+- **⚡ Riepilogo: WeChat 0-Click, spoofing di Microsoft 365, hack di Redis, individuazione del passcode AI e altro ancora**  
+  Fonte: The Hacker News, 21 Dec 2026, 15:10:41 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html>)
+
+- **Perché le password rubate da Infostealer sopravvivono all'infezione**  
+  Fonte: BleepingComputer, 21 Dec 2026, 15:01:11 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/>)
+
+- **Introduzione della limitazione tariffaria globale**  
+  Fonte: Cloudflare Blog - Security, 21 Dec 2026, 14:00:00 UTC  
+  [Leggi](<https://blog.cloudflare.com/global-rate-limiting/>)
+
 - **La violazione dei dati di Nestlé ha esposto le informazioni di 1 milione di account**  
   Fonte: BleepingComputer, 21 Dec 2026, 12:56:24 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/>)
 
-- **Quasi 5.000 abilità di agenti IA falsi inondano le classifiche di skills.sh per diffondere un infostealer di Windows**  
+- **Oltre 9.000 abilità di agenti IA falsi inondano le classifiche di skills.sh per diffondere un infostealer di Windows**  
   Fonte: The Hacker News, 21 Dec 2026, 12:29:54 UTC  
   [Leggi](<https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html>)
 
@@ -46,10 +150,6 @@
   Fonte: BleepingComputer, 19 Dec 2026, 15:26:32 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/>)
 
-- **La violazione di Konami ha colpito fino a 2,24 milioni di account risalenti al 2003**  
-  Fonte: BleepingComputer, 19 Dec 2026, 15:17:34 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/>)
-
 - **Google trova un nuovo modo per innescare un difetto critico del kernel Linux senza Multipath TCP**  
   Fonte: The Hacker News, 19 Dec 2026, 07:23:54 UTC  
   [Leggi](<https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html>)
@@ -62,25 +162,9 @@
   Fonte: The Hacker News, 19 Dec 2026, 06:49:06 UTC  
   [Leggi](<https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html>)
 
-- **La violazione di Quest Diagnostics espone i dati sanitari di 2,45 milioni di pazienti**  
-  Fonte: BleepingComputer, 18 Dec 2026, 22:41:27 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/>)
-
 - **Blogging di calamari del venerdì: due ore di calamari**  
   Fonte: Schneier on Security, 18 Dec 2026, 22:03:46 UTC  
   [Leggi](<https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html>)
-
-- **FreshBooks mette offline la piattaforma di contabilità dopo una minaccia alla sicurezza**  
-  Fonte: BleepingComputer, 18 Dec 2026, 21:11:31 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/>)
-
-- **I giganti polacchi dell’energia colpiti da attacchi informatici che interrompono le vendite delle stazioni di servizio**  
-  Fonte: BleepingComputer, 18 Dec 2026, 20:12:09 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/>)
-
-- **L'attacco del canale laterale potrebbe far trapelare i dati del vault 1Password verso qualsiasi sito**  
-  Fonte: BleepingComputer, 18 Dec 2026, 19:54:51 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/>)
 
 - **Hostelworld ammette la violazione dopo che gli ospiti sono stati colpiti dalla truffa delle prenotazioni WhatsApp**  
   Fonte: Graham Cluley, 18 Dec 2026, 18:30:02 UTC  
@@ -94,11 +178,7 @@
   Fonte: The Hacker News, 18 Dec 2026, 17:44:35 UTC  
   [Leggi](<https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html>)
 
-- **I chatbot sono la tua prima linea e il tuo rischio più grande**  
-  Fonte: BleepingComputer, 18 Dec 2026, 15:00:10 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/>)
-
-- **Difetti critici del proxy LiteLLM consentono il controllo dell'amministratore e il furto delle chiavi API del provider AI**  
+- **Difetti critici del proxy LiteLLM consentono il controllo dell'amministratore e il furto di chiavi API del provider di intelligenza artificiale**  
   Fonte: The Hacker News, 18 Dec 2026, 12:02:23 UTC  
   [Leggi](<https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html>)
 
@@ -114,29 +194,13 @@
   Fonte: The Hacker News, 18 Dec 2026, 11:25:19 UTC  
   [Leggi](<https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html>)
 
-- **Nuova vulnerabilità ESG di Barracuda sfruttata negli attacchi zero-day**  
-  Fonte: BleepingComputer, 18 Dec 2026, 11:24:48 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/>)
-
 - **Apache Traffic Server corregge 39 vulnerabilità, tra cui due difetti CVSS 3.1 con punteggio 10,0**  
   Fonte: The Hacker News, 18 Dec 2026, 11:13:35 UTC  
   [Leggi](<https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html>)
 
-- **La violazione dei dati di Deloitte ha esposto i dati di quasi 390.000 dipendenti**  
-  Fonte: BleepingComputer, 18 Dec 2026, 10:20:40 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/>)
-
-- **SonicWall avverte della vulnerabilità critica SMA1000 presa di mira negli attacchi**  
-  Fonte: BleepingComputer, 18 Dec 2026, 09:16:32 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/>)
-
 - **CISA segnala 21 difetti sotto attacco attivo, tra cui PingAM, Barracuda ESG e Drupal**  
   Fonte: The Hacker News, 18 Dec 2026, 08:56:08 UTC  
   [Leggi](<https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html>)
-
-- **1Password collega la violazione della sicurezza di novembre a un falso colloquio di lavoro**  
-  Fonte: BleepingComputer, 18 Dec 2026, 08:13:51 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/>)
 
 - **1L'hacking della password è iniziato con un falso colloquio di lavoro e ha portato al furto dei dati dell'account del cliente**  
   Fonte: The Hacker News, 18 Dec 2026, 06:04:58 UTC  
@@ -162,7 +226,7 @@
   Fonte: The Hacker News, 17 Dec 2026, 19:48:21 UTC  
   [Leggi](<https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html>)
 
-- **ThreatsDay: compromissione dell'account in 18 secondi, attacchi informatici alle banche basati sull'intelligenza artificiale, oltre 100 difetti critici e altre 17 storie**  
+- **ThreatsDay: compromissione dell'account in 18 secondi, attacchi bancari basati sull'intelligenza artificiale, oltre 100 difetti critici e altre 17 storie**  
   Fonte: The Hacker News, 17 Dec 2026, 18:55:47 UTC  
   [Leggi](<https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html>)
 
@@ -238,15 +302,7 @@
   Fonte: The Hacker News, 16 Dec 2026, 17:00:55 UTC  
   [Leggi](<https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html>)
 
-- **Gli hacker violano i sistemi CI del linguaggio di programmazione Julia, rubano chiavi AWS e token PyPI**  
-  Fonte: The Hacker News, 16 Dec 2026, 16:56:17 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/hackers-breach-julia-programming.html>)
-
-- **La nuova backdoor Pendlock Rust viene eseguita solo su computer approvati dagli aggressori per eludere il rilevamento**  
-  Fonte: The Hacker News, 16 Dec 2026, 15:16:11 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html>)
-
-- **Un anno in millisecondi: l'anno radar 2026 in rassegna**  
+- **A year in milliseconds: 2026 Radar Year in Review**  
   Fonte: Cloudflare Blog - Security, 16 Dec 2026, 14:01:07 UTC  
   [Leggi](<https://blog.cloudflare.com/radar-2026-year-in-review/>)
 
@@ -254,77 +310,21 @@
   Fonte: Cloudflare Blog - Security, 16 Dec 2026, 14:00:00 UTC  
   [Leggi](<https://blog.cloudflare.com/oidc-workers-bindings/>)
 
-- **Gli account GitHub di due ingegneri Redis sono stati violati in un attacco mirato alla chiave di firma dei pacchetti Linux**  
-  Fonte: The Hacker News, 16 Dec 2026, 12:54:08 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html>)
-
 - **Hackerare la legge**  
   Fonte: Schneier on Security, 16 Dec 2026, 12:02:57 UTC  
   [Leggi](<https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html>)
-
-- **Ricostruire il pianeta**  
-  Fonte: The Hacker News, 16 Dec 2026, 11:46:04 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/rebuild-planet.html>)
-
-- **GitLab corregge un difetto critico di ExifTool che potrebbe consentire l'esecuzione di codice tramite immagini create**  
-  Fonte: The Hacker News, 16 Dec 2026, 11:24:34 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html>)
-
-- **Gli hacker sfruttano la falla SAP NetWeaver di CVSS 10.0 per prendere di mira gli account privilegiati**  
-  Fonte: The Hacker News, 16 Dec 2026, 10:24:02 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html>)
-
-- **Il nuovo RandReaper UEFI Wiper prende di mira un'azienda israeliana legata alla difesa per distruggere i dati del disco**  
-  Fonte: The Hacker News, 16 Dec 2026, 07:14:09 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html>)
-
-- **Una falla del database Oracle24Shell vecchia di 24 anni consente agli aggressori di eseguire comandi del server senza effettuare l'accesso**  
-  Fonte: The Hacker News, 16 Dec 2026, 06:26:32 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html>)
-
-- **CISA segnala difetti critici di VMware vCenter e OnlyOFFICE sfruttati in attacchi nel mondo reale**  
-  Fonte: The Hacker News, 16 Dec 2026, 05:46:48 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html>)
 
 - **Gli strumenti di attacco dell’intelligenza artificiale stanno effettuando richieste di margine sul debito tecnologico**  
   Fonte: Krebs on Security, 16 Dec 2026, 03:00:29 UTC  
   [Leggi](<https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/>)
 
-- **L'attacco alla catena di fornitura di Bex scarica i segreti della produzione nei registri delle azioni pubbliche di GitHub**  
-  Fonte: The Hacker News, 15 Dec 2026, 16:22:43 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html>)
-
-- **Firme difettose hanno permesso ai ricercatori di recuperare 678 chiavi private di Bitcoin che contenevano 103 BTC**  
-  Fonte: The Hacker News, 15 Dec 2026, 16:10:25 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html>)
-
 - **Presentazione di Pwned Rewind: la cronologia delle violazioni dei dati in revisione**  
   Fonte: Troy Hunt, 15 Dec 2026, 16:05:21 UTC  
   [Leggi](<https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/>)
-
-- **Apple iOS 27.3 ripristina il bug di inoltro privato di iCloud che espone indirizzi IP reali**  
-  Fonte: The Hacker News, 15 Dec 2026, 14:27:17 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html>)
 
 - **Aggiornamento settimanale 534: in diretta da Vienna, tutte le violazioni dei dati della settimana**  
   Fonte: Troy Hunt, 15 Dec 2026, 13:15:56 UTC  
   [Leggi](<https://www.troyhunt.com/weekly-update-534/>)
 
-- **L'intelligenza artificiale recupera la digitazione dall'audio**  
-  Fonte: Schneier on Security, 15 Dec 2026, 12:03:49 UTC  
-  [Leggi](<https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html>)
 
-- **Costruire per la prossima era: aggiornamenti all'informativa sulla privacy e ai contratti di abbonamento di Cloudflare**  
-  Fonte: Cloudflare Blog - Security, 14 Dec 2026, 17:16:25 UTC  
-  [Leggi](<https://blog.cloudflare.com/terms-and-privacy-policy-update/>)
-
-- **Prossimi impegni di conferenza**  
-  Fonte: Schneier on Security, 14 Dec 2026, 17:09:37 UTC  
-  [Leggi](<https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html>)
-
-- **Gli agenti di hacking dell'intelligenza artificiale possono essere deragliati da un gioco di Tetris, scoprono i ricercatori**  
-  Fonte: Graham Cluley, 14 Dec 2026, 14:16:50 UTC  
-  [Leggi](<https://www.bitdefender.com/en-us/blog/hotforsecurity/ai-hacking-agents-derailed-game-tetris>)
-
-
-<!-- Ultimo aggiornamento: 2026-12-21 13:50:25 UTC -->
+<!-- Ultimo aggiornamento: 2026-12-22 13:12:10 UTC -->
