@@ -2,6 +2,50 @@
 
 ## Ultimi 7 giorni
 
+- **Lazarus implementa BLINDINGCAN riscritto con strumenti per decrittografare le password di Chrome ed Edge**  
+  Fonte: The Hacker News, 25 Dec 2026, 10:01:01 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html>)
+
+- **Un ricercatore trova 3 bypass del certificato client wolfSSL, tutti corretti senza CVE da tenere traccia**  
+  Fonte: The Hacker News, 25 Dec 2026, 09:15:38 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html>)
+
+- **Un difetto nel certificato iOS potrebbe consentire agli aggressori nelle vicinanze di forzare gli iPhone ad aprire i PDF AirDrop senza un tocco**  
+  Fonte: The Hacker News, 25 Dec 2026, 06:53:34 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html>)
+
+- **Chiave Adoptium trapelata utilizzata per firmare l'elenco del marketplace di Temurin 17 con URL di download alterato**  
+  Fonte: The Hacker News, 25 Dec 2026, 06:09:38 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html>)
+
+- **Google scopre una backdoor Linux nascosta nel pacchetto Anacron fornito con Ubuntu e Debian**  
+  Fonte: The Hacker News, 25 Dec 2026, 05:46:28 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html>)
+
+- **La violazione dei dati sanitari a Singapore colpisce 1,1 milioni di persone**  
+  Fonte: BleepingComputer, 24 Dec 2026, 20:35:45 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/>)
+
+- **PaperCut avverte dello sfruttamento attivo di molteplici difetti senza patch nei server NG/MF con connessione Internet**  
+  Fonte: The Hacker News, 24 Dec 2026, 16:02:30 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html>)
+
+- **Gli hacker installano caricatori di skimming su oltre 300 pagine di pagamento, inclusi portali fiscali e di previdenza sociale**  
+  Fonte: The Hacker News, 24 Dec 2026, 14:09:37 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html>)
+
+- **ThreatsDay: dirottamento della linea di punta del segnale, repository di modelli di intelligenza artificiale dannosi, botnet di 83 paesi e altre 17 storie**  
+  Fonte: The Hacker News, 24 Dec 2026, 14:06:20 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html>)
+
+- **KFC Japan avverte di una violazione dei dati che colpisce fino a 17,45 milioni di clienti**  
+  Fonte: BleepingComputer, 24 Dec 2026, 14:00:43 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/>)
+
+- **PaperCut NG, server MF presi di mira da attacchi zero-day assistiti dall'intelligenza artificiale**  
+  Fonte: BleepingComputer, 24 Dec 2026, 13:02:50 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/>)
+
 - **222 risultati della ricerca sulla crittografia di Anthropic**  
   Fonte: Schneier on Security, 24 Dec 2026, 12:07:46 UTC  
   [Leggi](<https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html>)
@@ -30,7 +74,7 @@
   Fonte: The Hacker News, 24 Dec 2026, 06:32:03 UTC  
   [Leggi](<https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html>)
 
-- **Gli hacker sfruttano due Zero-Days Quantum CatDV per creare account amministrativi e scrivere file**  
+- **Gli hacker sfruttano due Zero-Days di Quantum CatDV per creare account amministrativi e scrivere file**  
   Fonte: The Hacker News, 24 Dec 2026, 05:48:28 UTC  
   [Leggi](<https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html>)
 
@@ -138,17 +182,9 @@
   Fonte: BleepingComputer, 22 Dec 2026, 22:32:06 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/>)
 
-- **Gli hacker violano gli ambienti dei partner Microsoft Cloud presso Dicker Data**  
-  Fonte: BleepingComputer, 22 Dec 2026, 21:25:12 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/>)
-
 - **Presentazione del WAF autonomo: l'attacco è nello schema**  
   Fonte: Cloudflare Blog - Security, 22 Dec 2026, 20:50:57 UTC  
   [Leggi](<https://blog.cloudflare.com/autonomous-waf/>)
-
-- **La polizia tedesca indaga su un adolescente dietro la piattaforma farmaceutica Prime Market creata dall'intelligenza artificiale**  
-  Fonte: BleepingComputer, 22 Dec 2026, 18:50:58 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/>)
 
 - **Un hacker viola il W3C tramite un difetto critico del validatore HTML e ruba gli hash delle password degli account**  
   Fonte: The Hacker News, 22 Dec 2026, 17:42:41 UTC  
@@ -162,10 +198,6 @@
   Fonte: Cloudflare Blog - Security, 22 Dec 2026, 17:10:18 UTC  
   [Leggi](<https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/>)
 
-- **Vercel rimuove 9.100 competenze IA dannose che rubano le credenziali di Windows**  
-  Fonte: BleepingComputer, 22 Dec 2026, 16:32:08 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/>)
-
 - **Gli hacker abusano della pipeline di rilascio di PyMilvus per prendere di mira le credenziali degli sviluppatori cloud e AI**  
   Fonte: The Hacker News, 22 Dec 2026, 14:53:38 UTC  
   [Leggi](<https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html>)
@@ -178,7 +210,7 @@
   Fonte: The Hacker News, 22 Dec 2026, 12:00:00 UTC  
   [Leggi](<https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html>)
 
-- **Hacker russo incarcerato per oltre 8 anni dopo essersi offerto di vendere attacchi contro impianti energetici statunitensi ed europei**  
+- **Hacker russo incarcerato per oltre 8 anni dopo aver offerto di vendere attacchi contro impianti energetici statunitensi ed europei**  
   Fonte: Graham Cluley, 22 Dec 2026, 09:36:25 UTC  
   [Leggi](<https://www.bitdefender.com/en-us/blog/hotforsecurity/russian-energy-hacker-jailed-8-years>)
 
@@ -210,7 +242,7 @@
   Fonte: The Hacker News, 21 Dec 2026, 18:53:31 UTC  
   [Leggi](<https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html>)
 
-- **ShinyHunters sospettato di aver complottato per uccidere l'ex ricercatore di Google ed ex membro del gruppo**  
+- **ShinyHunters sospettato di aver complottato per uccidere un ex ricercatore di Google ed ex membro del gruppo**  
   Fonte: The Hacker News, 21 Dec 2026, 18:33:29 UTC  
   [Leggi](<https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html>)
 
@@ -286,41 +318,5 @@
   Fonte: The Hacker News, 18 Dec 2026, 17:44:35 UTC  
   [Leggi](<https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html>)
 
-- **Difetti critici del proxy LiteLLM consentono il controllo dell'amministratore e il furto delle chiavi API del provider AI**  
-  Fonte: The Hacker News, 18 Dec 2026, 12:02:23 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html>)
 
-- **AI utilizzata per recuperare documenti distrutti**  
-  Fonte: Schneier on Security, 18 Dec 2026, 12:01:55 UTC  
-  [Leggi](<https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html>)
-
-- **Presunti hacker iraniani utilizzano falsi siti di notizie del Consiglio Atlantico e della CBS per fornire backdoor**  
-  Fonte: The Hacker News, 18 Dec 2026, 11:37:38 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html>)
-
-- **Come dimostrare che i tuoi guardrail AI fermano gli attacchi reali**  
-  Fonte: The Hacker News, 18 Dec 2026, 11:25:19 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html>)
-
-- **Apache Traffic Server corregge 39 vulnerabilità, tra cui due difetti CVSS 3.1 con punteggio 10,0**  
-  Fonte: The Hacker News, 18 Dec 2026, 11:13:35 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html>)
-
-- **CISA segnala 21 difetti sotto attacco attivo, tra cui PingAM, Barracuda ESG e Drupal**  
-  Fonte: The Hacker News, 18 Dec 2026, 08:56:08 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html>)
-
-- **1L'hacking della password è iniziato con un falso colloquio di lavoro e ha portato al furto dei dati dell'account del cliente**  
-  Fonte: The Hacker News, 18 Dec 2026, 06:04:58 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html>)
-
-- **Gli hacker sfruttano altre due falle del backup Acronis negli attacchi di escalation dei privilegi cPanel**  
-  Fonte: The Hacker News, 18 Dec 2026, 06:00:54 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html>)
-
-- **Il bug critico della piattaforma AI ServiceNow sfruttato negli attacchi consente l'esecuzione di codice non autenticato**  
-  Fonte: The Hacker News, 18 Dec 2026, 05:21:43 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html>)
-
-
-<!-- Ultimo aggiornamento: 2026-12-24 12:58:25 UTC -->
+<!-- Ultimo aggiornamento: 2026-12-25 12:50:13 UTC -->
