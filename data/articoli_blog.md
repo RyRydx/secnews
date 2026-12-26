@@ -2,6 +2,38 @@
 
 ## Ultimi 7 giorni
 
+- **La violazione di Nexi espone i dati delle carte di circa 42.000 transazioni, inclusi alcuni CVV**  
+  Fonte: The Hacker News, 26 Dec 2026, 08:47:44 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html>)
+
+- **WebRTC Skimmer potrebbe aver rubato i dati delle carte di credito di oltre 32.000 clienti Supré**  
+  Fonte: The Hacker News, 26 Dec 2026, 06:46:11 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html>)
+
+- **L'operazione di frode informatica guidata dall'INTERPOL sequestra 142 milioni di dollari e identifica 5.760 sospetti**  
+  Fonte: The Hacker News, 25 Dec 2026, 22:10:54 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html>)
+
+- **Blog sui calamari del venerdì: El Nino porta più calamari giganti in California**  
+  Fonte: Schneier on Security, 25 Dec 2026, 22:01:41 UTC  
+  [Leggi](<https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html>)
+
+- **Un utente malintenzionato abusa del firewall dell’Università nella campagna WordPress che ha scansionato oltre 351.000 siti**  
+  Fonte: The Hacker News, 25 Dec 2026, 18:28:52 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html>)
+
+- **Gli hacker sfruttano il bug di elaborazione dei depositi di Coinbase per rubare fondi aziendali**  
+  Fonte: The Hacker News, 25 Dec 2026, 17:19:21 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html>)
+
+- **L'amministratore risolve un grave difetto RCE di pre-autenticazione, ma l'immagine Docker ufficiale fornisce ancora la versione vulnerabile**  
+  Fonte: The Hacker News, 25 Dec 2026, 15:53:47 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html>)
+
+- **Google trova una backdoor Anacron vecchia di un anno che colpisce Debian, Ubuntu, Kali Linux**  
+  Fonte: BleepingComputer, 25 Dec 2026, 15:21:32 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/>)
+
 - **Lazarus implementa BLINDINGCAN riscritto con strumenti per decrittografare le password di Chrome ed Edge**  
   Fonte: The Hacker News, 25 Dec 2026, 10:01:01 UTC  
   [Leggi](<https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html>)
@@ -118,7 +150,7 @@
   Fonte: The Hacker News, 23 Dec 2026, 15:29:06 UTC  
   [Leggi](<https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html>)
 
-- **InfraTrust avvisa in caso di difetti dei dispositivi di rete sfruttati e di attacchi basati sull'intelligenza artificiale**  
+- **InfraTrust warns of exploited network device flaws, AI-powered attacks**  
   Fonte: BleepingComputer, 23 Dec 2026, 15:00:10 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/>)
 
@@ -178,10 +210,6 @@
   Fonte: The Hacker News, 23 Dec 2026, 08:06:55 UTC  
   [Leggi](<https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html>)
 
-- **Il colosso assicurativo Sompo avverte di una violazione che espone 27,6 milioni di documenti**  
-  Fonte: BleepingComputer, 22 Dec 2026, 22:32:06 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/>)
-
 - **Presentazione del WAF autonomo: l'attacco è nello schema**  
   Fonte: Cloudflare Blog - Security, 22 Dec 2026, 20:50:57 UTC  
   [Leggi](<https://blog.cloudflare.com/autonomous-waf/>)
@@ -210,7 +238,7 @@
   Fonte: The Hacker News, 22 Dec 2026, 12:00:00 UTC  
   [Leggi](<https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html>)
 
-- **Hacker russo incarcerato per oltre 8 anni dopo aver offerto di vendere attacchi contro impianti energetici statunitensi ed europei**  
+- **Hacker russo incarcerato per oltre 8 anni dopo essersi offerto di vendere attacchi contro impianti energetici statunitensi ed europei**  
   Fonte: Graham Cluley, 22 Dec 2026, 09:36:25 UTC  
   [Leggi](<https://www.bitdefender.com/en-us/blog/hotforsecurity/russian-energy-hacker-jailed-8-years>)
 
@@ -218,7 +246,7 @@
   Fonte: The Hacker News, 22 Dec 2026, 08:51:20 UTC  
   [Leggi](<https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html>)
 
-- **Gli Stati Uniti svelano l'accusa di ShinyHunters per presunti attacchi informatici a danno di oltre 60 aziende**  
+- **Gli Stati Uniti svelano l'accusa di ShinyHunters per presunti attacchi hacker a più di 60 aziende**  
   Fonte: The Hacker News, 22 Dec 2026, 07:33:08 UTC  
   [Leggi](<https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html>)
 
@@ -226,11 +254,11 @@
   Fonte: The Hacker News, 22 Dec 2026, 02:39:40 UTC  
   [Leggi](<https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html>)
 
-- **Microsoft collega l'abuso delle credenziali Ivanti alla sospetta campagna Storm-3429 assistita da intelligenza artificiale**  
+- **Microsoft collega l'abuso delle credenziali Ivanti alla sospetta campagna Storm-3429 assistita dall'intelligenza artificiale**  
   Fonte: The Hacker News, 22 Dec 2026, 02:28:11 UTC  
   [Leggi](<https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html>)
 
-- **ClickDimensions mette la piattaforma offline mentre gli hacker abusano dei segreti delle app in 18 tenant**  
+- **ClickDimensions porta la piattaforma offline mentre gli hacker abusano dei segreti delle app in 18 tenant**  
   Fonte: The Hacker News, 22 Dec 2026, 02:26:28 UTC  
   [Leggi](<https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html>)
 
@@ -286,37 +314,5 @@
   Fonte: The Hacker News, 21 Dec 2026, 11:30:00 UTC  
   [Leggi](<https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html>)
 
-- **L'FBI denuncia una falsa società di blockchain collegata alla Corea del Nord collegata ad una rapina da 6,3 miliardi di dollari su Binance**  
-  Fonte: The Hacker News, 21 Dec 2026, 07:27:23 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html>)
 
-- **Google trova un nuovo modo per innescare un difetto critico del kernel Linux senza Multipath TCP**  
-  Fonte: The Hacker News, 19 Dec 2026, 07:23:54 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html>)
-
-- **Cinque false app Meta Muse sull'App Store di Apple dirottano gli account Facebook nonostante la 2FA**  
-  Fonte: The Hacker News, 19 Dec 2026, 06:57:04 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html>)
-
-- **Gli hacker sfruttano due difetti del plugin Acronis Backup che minacciano i server hosting Linux**  
-  Fonte: The Hacker News, 19 Dec 2026, 06:49:06 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html>)
-
-- **Blogging di calamari del venerdì: due ore di calamari**  
-  Fonte: Schneier on Security, 18 Dec 2026, 22:03:46 UTC  
-  [Leggi](<https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html>)
-
-- **Hostelworld ammette la violazione dopo che gli ospiti sono stati colpiti dalla truffa delle prenotazioni WhatsApp**  
-  Fonte: Graham Cluley, 18 Dec 2026, 18:30:02 UTC  
-  [Leggi](<https://www.bitdefender.com/en-us/blog/hotforsecurity/hostelworld-breach-whatsapp-booking-scam>)
-
-- **Nuova backdoor SUOMIRAT basata su Rust con funzionalità di worming implementate tramite attacchi ClickFix**  
-  Fonte: The Hacker News, 18 Dec 2026, 17:45:31 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html>)
-
-- **Gli hacker sfruttano otto difetti di Mitel MiCollab e MiVoice, inclusi bug RCE critici**  
-  Fonte: The Hacker News, 18 Dec 2026, 17:44:35 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html>)
-
-
-<!-- Ultimo aggiornamento: 2026-12-25 12:50:13 UTC -->
+<!-- Ultimo aggiornamento: 2026-12-26 12:07:58 UTC -->
