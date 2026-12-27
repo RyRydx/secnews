@@ -2,6 +2,18 @@
 
 ## Ultimi 7 giorni
 
+- **Orlando Health conferma l’interruzione causata dall’attacco informatico ARTEX basato sull’intelligenza artificiale**  
+  Fonte: BleepingComputer, 26 Dec 2026, 16:49:38 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/>)
+
+- **Coinbase conferma l'exploit del giorno di Natale dopo 80 milioni di dollari di prelievi di criptovalute**  
+  Fonte: BleepingComputer, 26 Dec 2026, 15:32:34 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/>)
+
+- **Kali Linux 2026.4 rilasciato con 5 nuovi strumenti, GNOME 51**  
+  Fonte: BleepingComputer, 26 Dec 2026, 14:31:40 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/>)
+
 - **La violazione di Nexi espone i dati delle carte di circa 42.000 transazioni, inclusi alcuni CVV**  
   Fonte: The Hacker News, 26 Dec 2026, 08:47:44 UTC  
   [Leggi](<https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html>)
@@ -150,7 +162,7 @@
   Fonte: The Hacker News, 23 Dec 2026, 15:29:06 UTC  
   [Leggi](<https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html>)
 
-- **InfraTrust warns of exploited network device flaws, AI-powered attacks**  
+- **InfraTrust avvisa in caso di difetti dei dispositivi di rete sfruttati e di attacchi basati sull'intelligenza artificiale**  
   Fonte: BleepingComputer, 23 Dec 2026, 15:00:10 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/>)
 
@@ -186,21 +198,9 @@
   Fonte: The Hacker News, 23 Dec 2026, 11:41:17 UTC  
   [Leggi](<https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html>)
 
-- **Il colosso dei servizi finanziari Voya rivela una violazione dei dati che colpisce i consulenti**  
-  Fonte: BleepingComputer, 23 Dec 2026, 10:40:05 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/>)
-
 - **L'attaccante di Scylla è tornato utilizzando le credenziali rubate che ScyllaDB aveva già cancellato da Jenkins**  
   Fonte: The Hacker News, 23 Dec 2026, 10:00:46 UTC  
   [Leggi](<https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html>)
-
-- **ServiceNow avverte dello sfruttamento zero-day della piattaforma AI negli attacchi**  
-  Fonte: BleepingComputer, 23 Dec 2026, 09:34:17 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/>)
-
-- **Un uomo si dichiara colpevole di riciclaggio di criptovalute rubate in una rapina da 190 milioni di dollari**  
-  Fonte: BleepingComputer, 23 Dec 2026, 08:30:49 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/>)
 
 - **WhatsApp inizia a implementare la crittografia ibrida post-quantistica per le chat individuali**  
   Fonte: The Hacker News, 23 Dec 2026, 08:21:46 UTC  
@@ -238,7 +238,7 @@
   Fonte: The Hacker News, 22 Dec 2026, 12:00:00 UTC  
   [Leggi](<https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html>)
 
-- **Hacker russo incarcerato per oltre 8 anni dopo essersi offerto di vendere attacchi contro impianti energetici statunitensi ed europei**  
+- **Hacker russo incarcerato per oltre 8 anni dopo aver offerto di vendere attacchi contro impianti energetici statunitensi ed europei**  
   Fonte: Graham Cluley, 22 Dec 2026, 09:36:25 UTC  
   [Leggi](<https://www.bitdefender.com/en-us/blog/hotforsecurity/russian-energy-hacker-jailed-8-years>)
 
@@ -254,11 +254,11 @@
   Fonte: The Hacker News, 22 Dec 2026, 02:39:40 UTC  
   [Leggi](<https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html>)
 
-- **Microsoft collega l'abuso delle credenziali Ivanti alla sospetta campagna Storm-3429 assistita dall'intelligenza artificiale**  
+- **Microsoft collega l'abuso delle credenziali Ivanti alla sospetta campagna Storm-3429 assistita da intelligenza artificiale**  
   Fonte: The Hacker News, 22 Dec 2026, 02:28:11 UTC  
   [Leggi](<https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html>)
 
-- **ClickDimensions porta la piattaforma offline mentre gli hacker abusano dei segreti delle app in 18 tenant**  
+- **ClickDimensions mette la piattaforma offline mentre gli hacker abusano dei segreti delle app in 18 tenant**  
   Fonte: The Hacker News, 22 Dec 2026, 02:26:28 UTC  
   [Leggi](<https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html>)
 
@@ -315,4 +315,4 @@
   [Leggi](<https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html>)
 
 
-<!-- Ultimo aggiornamento: 2026-12-26 12:07:58 UTC -->
+<!-- Ultimo aggiornamento: 2026-12-27 12:21:39 UTC -->
