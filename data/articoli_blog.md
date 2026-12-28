@@ -2,6 +2,50 @@
 
 ## Ultimi 7 giorni
 
+- **Microsoft disabiliterà l'autenticazione di base di Exchange Online per impostazione predefinita a gennaio**  
+  Fonte: BleepingComputer, 28 Dec 2026, 14:39:18 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/>)
+
+- **Microsoft Teams ora consente agli amministratori di bloccare le estensioni di file personalizzate**  
+  Fonte: BleepingComputer, 28 Dec 2026, 13:28:56 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/>)
+
+- **Il colosso dell’editoria accademica Springer Nature colpito da un attacco informatico**  
+  Fonte: BleepingComputer, 28 Dec 2026, 12:23:41 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/>)
+
+- **Backdoor in Debian Linux**  
+  Fonte: Schneier on Security, 28 Dec 2026, 12:03:41 UTC  
+  [Leggi](<https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html>)
+
+- **Il difetto critico dei cactus consente agli aggressori di creare account amministratore senza accedere ad alcune configurazioni Nginx**  
+  Fonte: The Hacker News, 28 Dec 2026, 05:46:55 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html>)
+
+- **Un intruso ha violato i sandbox Vibe di Mistral AI, esposizione del codice cliente e segreti irrisolti**  
+  Fonte: The Hacker News, 28 Dec 2026, 04:34:56 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html>)
+
+- **Un difetto critico di Apache ActiveMQ consente RCE non autenticato su broker con WebSocket abilitati**  
+  Fonte: The Hacker News, 28 Dec 2026, 04:16:20 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html>)
+
+- **Halo mette offline l'intera piattaforma PSA ospitata dopo che un exploit senza accesso per HaloPSA è stato reso pubblico**  
+  Fonte: The Hacker News, 28 Dec 2026, 03:49:24 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html>)
+
+- **Vim Flaw può eseguire comandi quando gli utenti aprono un file di testo nonostante i severi controlli della Modeline**  
+  Fonte: The Hacker News, 28 Dec 2026, 03:04:29 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html>)
+
+- **La violazione dei dati di Vodafone espone i dettagli bancari di alcuni clienti del Regno Unito**  
+  Fonte: BleepingComputer, 27 Dec 2026, 16:40:59 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/>)
+
+- **Rogers mette in guardia contro la violazione dei dati che colpisce i clienti di Internet e della TV**  
+  Fonte: BleepingComputer, 27 Dec 2026, 15:37:46 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/>)
+
 - **Orlando Health conferma l’interruzione causata dall’attacco informatico ARTEX basato sull’intelligenza artificiale**  
   Fonte: BleepingComputer, 26 Dec 2026, 16:49:38 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/>)
@@ -126,10 +170,6 @@
   Fonte: BleepingComputer, 23 Dec 2026, 20:56:29 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/>)
 
-- **Le agenzie australiane sospendono i servizi online durante le vacanze per contrastare gli hacker**  
-  Fonte: BleepingComputer, 23 Dec 2026, 20:19:22 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/>)
-
 - **Anthropic afferma che i manutentori open source hanno corretto 21.337 difetti rilevati dal suo scanner AI**  
   Fonte: The Hacker News, 23 Dec 2026, 19:36:16 UTC  
   [Leggi](<https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html>)
@@ -137,14 +177,6 @@
 - **Podcast Smashing Security n. 498: speciale Natale 2026**  
   Fonte: Graham Cluley, 23 Dec 2026, 19:15:37 UTC  
   [Leggi](<https://grahamcluley.com/smashing-security-podcast-498/>)
-
-- **Il W3C reimposta tutte le password degli account dopo che gli hacker hanno violato i suoi sistemi**  
-  Fonte: BleepingComputer, 23 Dec 2026, 18:33:14 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/>)
-
-- **Siti DigiCert, Barnes & Noble compromessi per rubare carte di credito**  
-  Fonte: BleepingComputer, 23 Dec 2026, 17:40:49 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/>)
 
 - **Il nuovo malware WA Sync ruba sessioni web di WhatsApp, cookie del browser e password salvate**  
   Fonte: The Hacker News, 23 Dec 2026, 16:50:51 UTC  
@@ -161,14 +193,6 @@
 - **Un utente malintenzionato utilizza l'intelligenza artificiale per dirottare cinque siti di giochi e download di software per diffondere malware Windows**  
   Fonte: The Hacker News, 23 Dec 2026, 15:29:06 UTC  
   [Leggi](<https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html>)
-
-- **InfraTrust avvisa in caso di difetti dei dispositivi di rete sfruttati e di attacchi basati sull'intelligenza artificiale**  
-  Fonte: BleepingComputer, 23 Dec 2026, 15:00:10 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/>)
-
-- **Il mercato dei giochi itch.io rivela una violazione dei dati che ha colpito i primi utenti**  
-  Fonte: BleepingComputer, 23 Dec 2026, 13:54:39 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/>)
 
 - **Il colloquio di lavoro che ha portato alla rapina di criptovalute da 6,3 miliardi di dollari di Binance**  
   Fonte: Graham Cluley, 23 Dec 2026, 13:33:10 UTC  
@@ -198,7 +222,7 @@
   Fonte: The Hacker News, 23 Dec 2026, 11:41:17 UTC  
   [Leggi](<https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html>)
 
-- **L'attaccante di Scylla è tornato utilizzando le credenziali rubate che ScyllaDB aveva già cancellato da Jenkins**  
+- **L'aggressore di Scylla è tornato utilizzando le credenziali rubate che ScyllaDB aveva già cancellato da Jenkins**  
   Fonte: The Hacker News, 23 Dec 2026, 10:00:46 UTC  
   [Leggi](<https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html>)
 
@@ -238,7 +262,7 @@
   Fonte: The Hacker News, 22 Dec 2026, 12:00:00 UTC  
   [Leggi](<https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html>)
 
-- **Hacker russo incarcerato per oltre 8 anni dopo aver offerto di vendere attacchi contro impianti energetici statunitensi ed europei**  
+- **Hacker russo incarcerato per oltre 8 anni dopo essersi offerto di vendere attacchi contro impianti energetici statunitensi ed europei**  
   Fonte: Graham Cluley, 22 Dec 2026, 09:36:25 UTC  
   [Leggi](<https://www.bitdefender.com/en-us/blog/hotforsecurity/russian-energy-hacker-jailed-8-years>)
 
@@ -254,11 +278,11 @@
   Fonte: The Hacker News, 22 Dec 2026, 02:39:40 UTC  
   [Leggi](<https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html>)
 
-- **Microsoft collega l'abuso delle credenziali Ivanti alla sospetta campagna Storm-3429 assistita da intelligenza artificiale**  
+- **Microsoft collega l'abuso delle credenziali Ivanti alla sospetta campagna Storm-3429 assistita dall'intelligenza artificiale**  
   Fonte: The Hacker News, 22 Dec 2026, 02:28:11 UTC  
   [Leggi](<https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html>)
 
-- **ClickDimensions mette la piattaforma offline mentre gli hacker abusano dei segreti delle app in 18 tenant**  
+- **ClickDimensions porta la piattaforma offline mentre gli hacker abusano dei segreti delle app in 18 tenant**  
   Fonte: The Hacker News, 22 Dec 2026, 02:26:28 UTC  
   [Leggi](<https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html>)
 
@@ -286,33 +310,5 @@
   Fonte: Troy Hunt, 21 Dec 2026, 17:40:04 UTC  
   [Leggi](<https://www.troyhunt.com/weekly-update-535/>)
 
-- **⚡ Riepilogo: WeChat 0-Click, spoofing di Microsoft 365, hack di Redis, individuazione del passcode AI e altro ancora**  
-  Fonte: The Hacker News, 21 Dec 2026, 15:10:41 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html>)
 
-- **Introduzione della limitazione tariffaria globale**  
-  Fonte: Cloudflare Blog - Security, 21 Dec 2026, 14:00:00 UTC  
-  [Leggi](<https://blog.cloudflare.com/global-rate-limiting/>)
-
-- **Oltre 9.000 abilità di agenti IA falsi inondano le classifiche di skills.sh per diffondere un infostealer di Windows**  
-  Fonte: The Hacker News, 21 Dec 2026, 12:29:54 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html>)
-
-- **Gli aggressori eseguono codice dannoso nella CLI Gemini e in altre build tramite richieste pull non unite**  
-  Fonte: The Hacker News, 21 Dec 2026, 12:21:36 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html>)
-
-- **Meta Spia le conversazioni dei Muse**  
-  Fonte: Schneier on Security, 21 Dec 2026, 12:02:10 UTC  
-  [Leggi](<https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html>)
-
-- **Una truffa sugli investimenti diffonde il rooting Android e malware iOS che prendono di mira oltre 150 app di portafoglio crittografico**  
-  Fonte: The Hacker News, 21 Dec 2026, 11:30:25 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html>)
-
-- **La tua migrazione post-quantistica ha bisogno di cinque scadenze**  
-  Fonte: The Hacker News, 21 Dec 2026, 11:30:00 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html>)
-
-
-<!-- Ultimo aggiornamento: 2026-12-27 12:21:39 UTC -->
+<!-- Ultimo aggiornamento: 2026-12-28 15:07:09 UTC -->
