@@ -2,6 +2,74 @@
 
 ## Ultimi 7 giorni
 
+- **Webinar: Perché proteggere le password non è più sufficiente**  
+  Fonte: BleepingComputer, 30 Dec 2026, 13:10:18 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/>)
+
+- **Un difetto glibc di Linux vecchio di 26 anni consente agli hacker di rootare sulla maggior parte delle distribuzioni**  
+  Fonte: BleepingComputer, 30 Dec 2026, 12:51:52 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/>)
+
+- **Il nuovo ladro di giochi di ruolo per macOS si presenta come aggiornamento di Chrome per rubare password e dirottare sessioni del browser**  
+  Fonte: The Hacker News, 30 Dec 2026, 11:42:48 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html>)
+
+- **Coinbase afferma che l'hacking del giorno di Natale non ha influito sui fondi dei clienti**  
+  Fonte: BleepingComputer, 30 Dec 2026, 09:16:32 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/>)
+
+- **La nuova falla del kernel Linux di BunkerBuster consente agli aggressori di aggirare i firewall**  
+  Fonte: BleepingComputer, 30 Dec 2026, 08:14:11 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/>)
+
+- **Migliaia di iPhone infettati da malware che legge indirizzi C2 nascosti nei loghi dei marchi**  
+  Fonte: The Hacker News, 30 Dec 2026, 07:57:59 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html>)
+
+- **CISA segnala 4 difetti attivamente sfruttati in GLPI, CAREL e Nu.Validator dietro la violazione del W3C**  
+  Fonte: The Hacker News, 30 Dec 2026, 05:18:45 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html>)
+
+- **Apache Software Foundation è stato violato tramite la demo pubblica di Syncope, esponendo backup e credenziali**  
+  Fonte: The Hacker News, 30 Dec 2026, 02:38:42 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html>)
+
+- **Buon 17° compleanno a KrebsOnSecurity.com**  
+  Fonte: Krebs on Security, 29 Dec 2026, 23:17:21 UTC  
+  [Leggi](<https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/>)
+
+- **PaperCut corregge sette difetti sfruttati negli attacchi zero-day**  
+  Fonte: BleepingComputer, 29 Dec 2026, 20:36:45 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/>)
+
+- **Gli hacker sfruttano il difetto critico RCE nell'agente AI ByteDance**  
+  Fonte: BleepingComputer, 29 Dec 2026, 19:17:32 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/>)
+
+- **Il Wyoming dichiara lo stato di emergenza dopo un’ondata di attacchi informatici**  
+  Fonte: BleepingComputer, 29 Dec 2026, 16:32:43 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/>)
+
+- **Google conferma che gli hacker hanno rubato il codice modello AI di Gemini 4 durante l'attacco informatico di Natale**  
+  Fonte: The Hacker News, 29 Dec 2026, 16:11:48 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html>)
+
+- **Anthropic rimuove il modulo nascosto di impronte digitali del desktop Claude e disabilita il codice simile Android e iOS**  
+  Fonte: The Hacker News, 29 Dec 2026, 16:11:45 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html>)
+
+- **Il difetto di fuga della VM QEMU costringe i cicli di alimentazione del VPS mentre il provider di hosting avverte che i riavvii non sono sufficienti**  
+  Fonte: The Hacker News, 29 Dec 2026, 16:07:53 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html>)
+
+- **Google conferma che gli hacker hanno rubato il codice del modello AI di Gemini 4 in violazione**  
+  Fonte: BleepingComputer, 29 Dec 2026, 15:00:16 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/>)
+
+- **Raccoglitore dati Claude Code nascosto utilizzato da meno del 10% degli utenti**  
+  Fonte: BleepingComputer, 29 Dec 2026, 14:43:10 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/>)
+
 - **La nuova falla del kernel Linux "BunkerBuster" consente agli aggressori di raggiungere servizi bloccati dalle regole del firewall IPv6**  
   Fonte: The Hacker News, 29 Dec 2026, 12:46:39 UTC  
   [Leggi](<https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html>)
@@ -78,10 +146,6 @@
   Fonte: BleepingComputer, 28 Dec 2026, 21:37:41 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/>)
 
-- **HaloPSA esorta gli utenti self-hosted ad andare offline durante gli attacchi zero-day**  
-  Fonte: BleepingComputer, 28 Dec 2026, 19:59:35 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/>)
-
 - **⚡ Riepilogo: iPhone 0-Day, Halo2Shell, modelli IA non censurati, violazione del W3C, exploit Coinbase e altro ancora**  
   Fonte: The Hacker News, 28 Dec 2026, 17:00:39 UTC  
   [Leggi](<https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html>)
@@ -101,26 +165,6 @@
 - **Google vieta l'uso di Gemini per violare la crittografia seguendo OpenAI e Anthropic**  
   Fonte: The Hacker News, 28 Dec 2026, 15:47:05 UTC  
   [Leggi](<https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html>)
-
-- **Mistral AI rileva la violazione e chiede agli utenti di ruotare le credenziali**  
-  Fonte: BleepingComputer, 28 Dec 2026, 15:45:22 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/>)
-
-- **Anthropic rimuove lo scanner di sistema dell'app Claude dopo il contraccolpo sulla privacy**  
-  Fonte: BleepingComputer, 28 Dec 2026, 15:23:54 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/>)
-
-- **Microsoft disabiliterà l'autenticazione di base di Exchange Online per impostazione predefinita a gennaio**  
-  Fonte: BleepingComputer, 28 Dec 2026, 14:39:18 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/>)
-
-- **Microsoft Teams ora consente agli amministratori di bloccare le estensioni di file personalizzate**  
-  Fonte: BleepingComputer, 28 Dec 2026, 13:28:56 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/>)
-
-- **Il colosso dell’editoria accademica Springer Nature colpito da un attacco informatico**  
-  Fonte: BleepingComputer, 28 Dec 2026, 12:23:41 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/>)
 
 - **Backdoor in Debian Linux**  
   Fonte: Schneier on Security, 28 Dec 2026, 12:03:41 UTC  
@@ -145,18 +189,6 @@
 - **Vim Flaw può eseguire comandi quando gli utenti aprono un file di testo nonostante i severi controlli della Modeline**  
   Fonte: The Hacker News, 28 Dec 2026, 03:04:29 UTC  
   [Leggi](<https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html>)
-
-- **La violazione dei dati di Vodafone espone i dettagli bancari di alcuni clienti del Regno Unito**  
-  Fonte: BleepingComputer, 27 Dec 2026, 16:40:59 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/>)
-
-- **Rogers mette in guardia contro la violazione dei dati che colpisce i clienti di Internet e della TV**  
-  Fonte: BleepingComputer, 27 Dec 2026, 15:37:46 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/>)
-
-- **Orlando Health conferma l’interruzione causata dall’attacco informatico ARTEX basato sull’intelligenza artificiale**  
-  Fonte: BleepingComputer, 26 Dec 2026, 16:49:38 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/>)
 
 - **La violazione di Nexi espone i dati delle carte di circa 42.000 transazioni, inclusi alcuni CVV**  
   Fonte: The Hacker News, 26 Dec 2026, 08:47:44 UTC  
@@ -258,49 +290,9 @@
   Fonte: The Hacker News, 23 Dec 2026, 16:09:00 UTC  
   [Leggi](<https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html>)
 
-- **Grafana corregge un difetto critico delle espressioni SQL che potrebbe consentire agli spettatori di eseguire codice arbitrario**  
-  Fonte: The Hacker News, 23 Dec 2026, 15:43:25 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/grafana-patches-critical-sql.html>)
-
-- **Un utente malintenzionato utilizza l'intelligenza artificiale per dirottare cinque siti di giochi e download di software per diffondere malware Windows**  
-  Fonte: The Hacker News, 23 Dec 2026, 15:29:06 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html>)
-
 - **Il colloquio di lavoro che ha portato alla rapina di criptovalute da 6,3 miliardi di dollari di Binance**  
   Fonte: Graham Cluley, 23 Dec 2026, 13:33:10 UTC  
   [Leggi](<https://www.bitdefender.com/en-us/blog/hotforsecurity/job-interview-binances-6-3-billion-crypto-heist>)
 
-- **Il difetto DNSSEC consente agli aggressori di ingannare i principali risolutori DNS inducendoli ad autenticare risposte contraffatte**  
-  Fonte: The Hacker News, 23 Dec 2026, 12:56:04 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html>)
 
-- **548 CVE del kernel Linux arrivano in un giorno, guidati da una vulnerabilità di lettura della memoria del kernel locale vecchia di 14 anni**  
-  Fonte: The Hacker News, 23 Dec 2026, 12:16:48 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html>)
-
-- **Redis conferma che le credenziali rubate sono state utilizzate per ottenere l'accesso non autorizzato dopo la violazione**  
-  Fonte: The Hacker News, 23 Dec 2026, 12:09:21 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html>)
-
-- **Offerta di Anthropic per finanziare la ricerca biologica**  
-  Fonte: Schneier on Security, 23 Dec 2026, 12:01:00 UTC  
-  [Leggi](<https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html>)
-
-- **Perché la verifica dell'Helpdesk deve funzionare in entrambi i modi**  
-  Fonte: The Hacker News, 23 Dec 2026, 11:43:04 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html>)
-
-- **Gli hacker utilizzano DarkSword sui siti di notizie per rubare password, messaggi e portafogli crittografici dell'iPhone**  
-  Fonte: The Hacker News, 23 Dec 2026, 11:41:17 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html>)
-
-- **Presentazione del WAF autonomo: l'attacco è nello schema**  
-  Fonte: Cloudflare Blog - Security, 22 Dec 2026, 20:50:57 UTC  
-  [Leggi](<https://blog.cloudflare.com/autonomous-waf/>)
-
-- **Lezioni dal fronte: difesa dagli attacchi informatici basati sull'intelligenza artificiale**  
-  Fonte: Cloudflare Blog - Security, 22 Dec 2026, 17:10:18 UTC  
-  [Leggi](<https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/>)
-
-
-<!-- Ultimo aggiornamento: 2026-12-29 14:14:17 UTC -->
+<!-- Ultimo aggiornamento: 2026-12-30 13:24:31 UTC -->
