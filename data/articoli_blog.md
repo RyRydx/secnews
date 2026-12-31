@@ -2,6 +2,62 @@
 
 ## Ultimi 7 giorni
 
+- **GitHub si affretta a correggere un difetto che potrebbe compromettere i flussi di lavoro CI/CD, interrompendo temporaneamente le azioni**  
+  Fonte: The Hacker News, 31 Dec 2026, 11:54:01 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html>)
+
+- **Anche Anthropic ha dovuto affrontare un attacco informatico simile a quello che ha portato al furto del codice Gemini 4 di Google**  
+  Fonte: The Hacker News, 31 Dec 2026, 08:51:31 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html>)
+
+- **CISA segnala 8 difetti attivamente sfruttati in Trellix HX, VMware vCenter e PaperCut**  
+  Fonte: The Hacker News, 31 Dec 2026, 08:48:35 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html>)
+
+- **Google lancia la protezione TLS post-quantum per i dispositivi Android 12 e versioni successive supportati**  
+  Fonte: The Hacker News, 31 Dec 2026, 08:34:19 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html>)
+
+- **Il nuovo difetto Vim consente l'esecuzione di comandi Linux e macOS all'apertura dei file**  
+  Fonte: BleepingComputer, 31 Dec 2026, 08:15:23 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/>)
+
+- **NSA e CISA sollecitano un'azione immediata su 3 sistemi crittografici dopo le scoperte dell'intelligenza artificiale**  
+  Fonte: The Hacker News, 31 Dec 2026, 02:17:50 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html>)
+
+- **Zoho conferma che gli hacker hanno rubato i dati dei clienti dopo aver compromesso gli account di due dipendenti**  
+  Fonte: The Hacker News, 31 Dec 2026, 01:18:44 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html>)
+
+- **Gli hacker assistiti dall'intelligenza artificiale hanno abusato dell'API del ticket HaloPSA settimane prima della divulgazione di Halo2Shell**  
+  Fonte: The Hacker News, 31 Dec 2026, 01:14:13 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html>)
+
+- **La NSA conferma i punti deboli nella crittografia ECC, DSA e Diffie-Hellman**  
+  Fonte: BleepingComputer, 30 Dec 2026, 22:47:28 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/>)
+
+- **Le e-mail di phishing di Princess Cruises utilizzano dati reali di prenotazione dei clienti**  
+  Fonte: BleepingComputer, 30 Dec 2026, 16:31:42 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/>)
+
+- **Gli hacker del supporto IT falso hanno spostato 44 GB di dati nel cloud in 80 minuti**  
+  Fonte: BleepingComputer, 30 Dec 2026, 15:26:18 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/>)
+
+- **Un hacker sfrutta la falla critica di Citrix NetScaler per ottenere 94 sessioni non autorizzate in 8 secondi**  
+  Fonte: The Hacker News, 30 Dec 2026, 15:18:58 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html>)
+
+- **Ubiquiti corregge un difetto critico di bypass dell'autenticazione nei router, gateway e firewall UniFi**  
+  Fonte: The Hacker News, 30 Dec 2026, 15:07:26 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/ubiquiti-patches-critical.html>)
+
+- **Apache Software Foundation rileva una violazione e reimposta le credenziali**  
+  Fonte: BleepingComputer, 30 Dec 2026, 13:58:29 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/>)
+
 - **Webinar: Perché proteggere le password non è più sufficiente**  
   Fonte: BleepingComputer, 30 Dec 2026, 13:10:18 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/>)
@@ -42,7 +98,7 @@
   Fonte: BleepingComputer, 29 Dec 2026, 20:36:45 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/>)
 
-- **Gli hacker sfruttano il difetto critico RCE nell'agente AI ByteDance**  
+- **Gli hacker sfruttano un difetto critico RCE nell'agente AI ByteDance**  
   Fonte: BleepingComputer, 29 Dec 2026, 19:17:32 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/>)
 
@@ -50,15 +106,15 @@
   Fonte: BleepingComputer, 29 Dec 2026, 16:32:43 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/>)
 
-- **Google conferma che gli hacker hanno rubato il codice modello AI di Gemini 4 durante l'attacco informatico di Natale**  
+- **Google conferma che gli hacker hanno rubato il codice del modello AI di Gemini 4 durante l'attacco informatico di Natale**  
   Fonte: The Hacker News, 29 Dec 2026, 16:11:48 UTC  
   [Leggi](<https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html>)
 
-- **Anthropic rimuove il modulo nascosto di impronte digitali del desktop Claude e disabilita il codice simile Android e iOS**  
+- **Anthropic rimuove il modulo nascosto di impronte digitali del desktop Claude e disabilita il codice Android e iOS simile**  
   Fonte: The Hacker News, 29 Dec 2026, 16:11:45 UTC  
   [Leggi](<https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html>)
 
-- **Il difetto di fuga della VM QEMU costringe i cicli di alimentazione del VPS mentre il provider di hosting avverte che i riavvii non sono sufficienti**  
+- **Il difetto di fuga della VM QEMU impone cicli di alimentazione del VPS mentre il provider di hosting avverte che i riavvii non sono sufficienti**  
   Fonte: The Hacker News, 29 Dec 2026, 16:07:53 UTC  
   [Leggi](<https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html>)
 
@@ -90,21 +146,9 @@
   Fonte: Schneier on Security, 29 Dec 2026, 12:04:28 UTC  
   [Leggi](<https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html>)
 
-- **CISA mette in guardia contro attacchi attivi che sfruttano le falle dei software SonicWall, Movable Type e Rocket**  
+- **CISA mette in guardia contro attacchi attivi che sfruttano le falle di SonicWall, Movable Type e Rocket Software**  
   Fonte: The Hacker News, 29 Dec 2026, 12:03:05 UTC  
   [Leggi](<https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html>)
-
-- **Microsoft Defender non riesce a bloccare i siti dannosi sugli iPhone**  
-  Fonte: BleepingComputer, 29 Dec 2026, 10:56:50 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/>)
-
-- **CISA conferma che il bypass dell'autenticazione di SonicWall viene ora sfruttato negli attacchi**  
-  Fonte: BleepingComputer, 29 Dec 2026, 09:16:32 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/>)
-
-- **Citrix rivela la violazione e sollecita i clienti a ruotare le credenziali**  
-  Fonte: BleepingComputer, 29 Dec 2026, 08:14:58 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/>)
 
 - **Gli hacker sfruttano il difetto CVSS 10.0 ByteDance UI-TARS ancora senza patch nei pacchetti da 3 npm**  
   Fonte: The Hacker News, 29 Dec 2026, 07:50:25 UTC  
@@ -138,14 +182,6 @@
   Fonte: The Hacker News, 29 Dec 2026, 03:01:25 UTC  
   [Leggi](<https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html>)
 
-- **Il Giappone sospende alcuni servizi online dopo la violazione del portale My Number**  
-  Fonte: BleepingComputer, 28 Dec 2026, 22:51:08 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/>)
-
-- **Blackboard conferma la violazione della sicurezza dietro l'interruzione globale del sistema LMS**  
-  Fonte: BleepingComputer, 28 Dec 2026, 21:37:41 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/>)
-
 - **⚡ Riepilogo: iPhone 0-Day, Halo2Shell, modelli IA non censurati, violazione del W3C, exploit Coinbase e altro ancora**  
   Fonte: The Hacker News, 28 Dec 2026, 17:00:39 UTC  
   [Leggi](<https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html>)
@@ -162,7 +198,7 @@
   Fonte: The Hacker News, 28 Dec 2026, 16:04:50 UTC  
   [Leggi](<https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html>)
 
-- **Google vieta l'uso di Gemini per violare la crittografia seguendo OpenAI e Anthropic**  
+- **Google vieta l'uso di Gemini per crackare la crittografia seguendo OpenAI e Anthropic**  
   Fonte: The Hacker News, 28 Dec 2026, 15:47:05 UTC  
   [Leggi](<https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html>)
 
@@ -182,7 +218,7 @@
   Fonte: The Hacker News, 28 Dec 2026, 04:16:20 UTC  
   [Leggi](<https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html>)
 
-- **Halo mette offline la sua intera piattaforma PSA ospitata dopo che un exploit senza accesso per HaloPSA è diventato pubblico**  
+- **Halo mette offline l'intera piattaforma PSA ospitata dopo che un exploit senza accesso per HaloPSA è stato reso pubblico**  
   Fonte: The Hacker News, 28 Dec 2026, 03:49:24 UTC  
   [Leggi](<https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html>)
 
@@ -206,7 +242,7 @@
   Fonte: Schneier on Security, 25 Dec 2026, 22:01:41 UTC  
   [Leggi](<https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html>)
 
-- **Un utente malintenzionato abusa del firewall dell’Università nella campagna WordPress che ha scansionato oltre 351.000 siti**  
+- **L’aggressore abusa del firewall dell’Università nella campagna WordPress che ha scansionato oltre 351.000 siti**  
   Fonte: The Hacker News, 25 Dec 2026, 18:28:52 UTC  
   [Leggi](<https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html>)
 
@@ -218,7 +254,7 @@
   Fonte: The Hacker News, 25 Dec 2026, 15:53:47 UTC  
   [Leggi](<https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html>)
 
-- **Lazarus implementa BLINDINGCAN riscritto con strumenti per decrittografare le password Chrome ed Edge**  
+- **Lazarus implementa BLINDINGCAN riscritto con strumenti per decrittografare le password di Chrome ed Edge**  
   Fonte: The Hacker News, 25 Dec 2026, 10:01:01 UTC  
   [Leggi](<https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html>)
 
@@ -242,57 +278,5 @@
   Fonte: The Hacker News, 24 Dec 2026, 16:02:30 UTC  
   [Leggi](<https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html>)
 
-- **Gli hacker installano caricatori di skimming su oltre 300 pagine di pagamento, inclusi portali fiscali e di previdenza sociale**  
-  Fonte: The Hacker News, 24 Dec 2026, 14:09:37 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html>)
 
-- **ThreatsDay: dirottamento della linea di punta del segnale, repository di modelli di intelligenza artificiale dannosi, botnet di 83 paesi e altre 17 storie**  
-  Fonte: The Hacker News, 24 Dec 2026, 14:06:20 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html>)
-
-- **222 risultati della ricerca sulla crittografia di Anthropic**  
-  Fonte: Schneier on Security, 24 Dec 2026, 12:07:46 UTC  
-  [Leggi](<https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html>)
-
-- **I ricercatori scoprono oltre 40 archivi di volti abbracciati utilizzati per testare gli attacchi all'infrastruttura IA**  
-  Fonte: The Hacker News, 24 Dec 2026, 09:24:19 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html>)
-
-- **Gli aggressori sfruttano 3 difetti critici di Trellix HX, incluso un difetto di esecuzione dei comandi CVSS 10.0**  
-  Fonte: The Hacker News, 24 Dec 2026, 09:24:16 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html>)
-
-- **Le app Fake Muse sono state espulse dall'App Store a causa dello schema di dirottamento di Facebook**  
-  Fonte: Graham Cluley, 24 Dec 2026, 08:58:37 UTC  
-  [Leggi](<https://www.bitdefender.com/en-us/blog/hotforsecurity/fake-muse-apps-app-store-facebook-hijacking>)
-
-- **Microsoft avverte di un difetto SMB senza patch che impedisce la firma in Windows 11 e Windows Server**  
-  Fonte: The Hacker News, 24 Dec 2026, 06:32:03 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html>)
-
-- **Gli hacker sfruttano due Zero-Days Quantum CatDV per creare account amministrativi e scrivere file**  
-  Fonte: The Hacker News, 24 Dec 2026, 05:48:28 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html>)
-
-- **Anthropic afferma che i manutentori open source hanno corretto 21.337 difetti rilevati dal suo scanner AI**  
-  Fonte: The Hacker News, 23 Dec 2026, 19:36:16 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html>)
-
-- **Podcast Smashing Security n. 498: speciale Natale 2026**  
-  Fonte: Graham Cluley, 23 Dec 2026, 19:15:37 UTC  
-  [Leggi](<https://grahamcluley.com/smashing-security-podcast-498/>)
-
-- **Il nuovo malware WA Sync ruba sessioni web di WhatsApp, cookie del browser e password salvate**  
-  Fonte: The Hacker News, 23 Dec 2026, 16:50:51 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html>)
-
-- **Un difetto critico di MongoDB Ops Manager consente agli aggressori non autenticati di reimpostare le password dell'amministratore**  
-  Fonte: The Hacker News, 23 Dec 2026, 16:09:00 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html>)
-
-- **Il colloquio di lavoro che ha portato alla rapina di criptovalute da 6,3 miliardi di dollari di Binance**  
-  Fonte: Graham Cluley, 23 Dec 2026, 13:33:10 UTC  
-  [Leggi](<https://www.bitdefender.com/en-us/blog/hotforsecurity/job-interview-binances-6-3-billion-crypto-heist>)
-
-
-<!-- Ultimo aggiornamento: 2026-12-30 13:24:31 UTC -->
+<!-- Ultimo aggiornamento: 2026-12-31 13:41:04 UTC -->
