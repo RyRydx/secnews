@@ -2,6 +2,66 @@
 
 ## Ultimi 7 giorni
 
+- **Il nuovo kit di exploit iOS "d0wnp0ur" prende di mira gli iPhone per rubare i cookie di sessione**  
+  Fonte: BleepingComputer, 01 Jan 2027, 13:31:39 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/>)
+
+- **Pentesting autonomo basato sull’intelligenza artificiale nel 2027: perché la prova di exploit batte il conteggio delle vulnerabilità**  
+  Fonte: The Hacker News, 01 Jan 2027, 11:30:00 UTC  
+  [Leggi](<https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html>)
+
+- **Gli agenti IA di ProjectDiscovery inseriscono il codice per il furto di credenziali nei modelli Nuclei**  
+  Fonte: The Hacker News, 01 Jan 2027, 11:20:28 UTC  
+  [Leggi](<https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html>)
+
+- **Anthropic ammette di condividere i titoli della chat di Claude con una società di rilevamento delle frodi per 2,5 anni**  
+  Fonte: The Hacker News, 01 Jan 2027, 10:32:44 UTC  
+  [Leggi](<https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html>)
+
+- **Foxit conferma la violazione della console di amministrazione e invita gli utenti di Microsoft Entra a revocare i segreti dell'app**  
+  Fonte: The Hacker News, 01 Jan 2027, 07:02:29 UTC  
+  [Leggi](<https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html>)
+
+- **La violazione di Zapier espone i record dei clienti e potrebbe avere chiavi API e token di accesso compromessi**  
+  Fonte: The Hacker News, 01 Jan 2027, 06:54:38 UTC  
+  [Leggi](<https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html>)
+
+- **La CISA ordina alle agenzie federali di applicare la patch HaloPSA entro il 3 gennaio in un contesto di sfruttamento attivo**  
+  Fonte: The Hacker News, 01 Jan 2027, 05:47:13 UTC  
+  [Leggi](<https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html>)
+
+- **ThreatsDay: violazione dei dati dell'FBI, correzioni record di OpenSSH, ransomware AI-Run e altre 17 storie**  
+  Fonte: The Hacker News, 01 Jan 2027, 02:03:26 UTC  
+  [Leggi](<https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html>)
+
+- **La Virginia dichiara lo stato di emergenza per l’escalation degli attacchi informatici all’intelligenza artificiale**  
+  Fonte: BleepingComputer, 31 Dec 2026, 20:56:54 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/>)
+
+- **La corte olandese vieta gli occhiali Meta Smart**  
+  Fonte: Schneier on Security, 31 Dec 2026, 17:03:09 UTC  
+  [Leggi](<https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html>)
+
+- **Anthropic conferma gli attacchi informatici falliti durante la violazione dell'intelligenza artificiale di Google**  
+  Fonte: BleepingComputer, 31 Dec 2026, 16:14:11 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/>)
+
+- **La violazione dei dati di Vail Resorts ha rivelato le informazioni personali di 8,9 milioni di ospiti**  
+  Fonte: BleepingComputer, 31 Dec 2026, 15:49:47 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/>)
+
+- **Aggiornamento settimanale 536: live con Scott Helme da una baita sulle montagne norvegesi**  
+  Fonte: Troy Hunt, 31 Dec 2026, 15:44:51 UTC  
+  [Leggi](<https://www.troyhunt.com/weekly-update-536/>)
+
+- **ZeroTier rivela una violazione collegata al sospetto Zero-Day e invita gli utenti a ricreare le reti**  
+  Fonte: The Hacker News, 31 Dec 2026, 15:17:26 UTC  
+  [Leggi](<https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html>)
+
+- **Zoho conferma la violazione dei dati dopo che gli hacker hanno compromesso gli account dei dipendenti**  
+  Fonte: BleepingComputer, 31 Dec 2026, 14:45:30 UTC  
+  [Leggi](<https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/>)
+
 - **GitHub si affretta a correggere un difetto che potrebbe compromettere i flussi di lavoro CI/CD, interrompendo temporaneamente le azioni**  
   Fonte: The Hacker News, 31 Dec 2026, 11:54:01 UTC  
   [Leggi](<https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html>)
@@ -98,14 +158,6 @@
   Fonte: BleepingComputer, 29 Dec 2026, 20:36:45 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/>)
 
-- **Gli hacker sfruttano un difetto critico RCE nell'agente AI ByteDance**  
-  Fonte: BleepingComputer, 29 Dec 2026, 19:17:32 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/>)
-
-- **Il Wyoming dichiara lo stato di emergenza dopo un’ondata di attacchi informatici**  
-  Fonte: BleepingComputer, 29 Dec 2026, 16:32:43 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/>)
-
 - **Google conferma che gli hacker hanno rubato il codice del modello AI di Gemini 4 durante l'attacco informatico di Natale**  
   Fonte: The Hacker News, 29 Dec 2026, 16:11:48 UTC  
   [Leggi](<https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html>)
@@ -118,14 +170,6 @@
   Fonte: The Hacker News, 29 Dec 2026, 16:07:53 UTC  
   [Leggi](<https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html>)
 
-- **Google conferma che gli hacker hanno rubato il codice del modello AI di Gemini 4 in violazione**  
-  Fonte: BleepingComputer, 29 Dec 2026, 15:00:16 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/>)
-
-- **Raccoglitore dati Claude Code nascosto utilizzato da meno del 10% degli utenti**  
-  Fonte: BleepingComputer, 29 Dec 2026, 14:43:10 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/>)
-
 - **La nuova falla del kernel Linux "BunkerBuster" consente agli aggressori di raggiungere servizi bloccati dalle regole del firewall IPv6**  
   Fonte: The Hacker News, 29 Dec 2026, 12:46:39 UTC  
   [Leggi](<https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html>)
@@ -133,10 +177,6 @@
 - **Laravel Livewire risolve un difetto critico che potrebbe consentire agli aggressori non autenticati di eseguire codice PHP**  
   Fonte: The Hacker News, 29 Dec 2026, 12:31:15 UTC  
   [Leggi](<https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html>)
-
-- **Red Hat mette offline Ansible Galaxy a seguito di una violazione della sicurezza**  
-  Fonte: BleepingComputer, 29 Dec 2026, 12:28:42 UTC  
-  [Leggi](<https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/>)
 
 - **Un quadro difensivo per mitigare gli attacchi agenti**  
   Fonte: The Hacker News, 29 Dec 2026, 12:15:11 UTC  
@@ -246,37 +286,5 @@
   Fonte: The Hacker News, 25 Dec 2026, 18:28:52 UTC  
   [Leggi](<https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html>)
 
-- **Gli hacker sfruttano il bug di elaborazione dei depositi di Coinbase per rubare fondi aziendali**  
-  Fonte: The Hacker News, 25 Dec 2026, 17:19:21 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html>)
 
-- **L'amministratore risolve un grave difetto RCE di pre-autenticazione, ma l'immagine Docker ufficiale fornisce ancora la versione vulnerabile**  
-  Fonte: The Hacker News, 25 Dec 2026, 15:53:47 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html>)
-
-- **Lazarus implementa BLINDINGCAN riscritto con strumenti per decrittografare le password di Chrome ed Edge**  
-  Fonte: The Hacker News, 25 Dec 2026, 10:01:01 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html>)
-
-- **Un ricercatore trova 3 bypass del certificato client wolfSSL, tutti corretti senza CVE da tenere traccia**  
-  Fonte: The Hacker News, 25 Dec 2026, 09:15:38 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html>)
-
-- **Un difetto nel certificato iOS potrebbe consentire agli aggressori nelle vicinanze di forzare gli iPhone ad aprire i PDF AirDrop senza un tocco**  
-  Fonte: The Hacker News, 25 Dec 2026, 06:53:34 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html>)
-
-- **Chiave Adoptium trapelata utilizzata per firmare l'elenco del marketplace di Temurin 17 con URL di download alterato**  
-  Fonte: The Hacker News, 25 Dec 2026, 06:09:38 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html>)
-
-- **Google scopre una backdoor Linux nascosta nel pacchetto Anacron fornito con Ubuntu e Debian**  
-  Fonte: The Hacker News, 25 Dec 2026, 05:46:28 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html>)
-
-- **PaperCut avverte dello sfruttamento attivo di molteplici difetti senza patch nei server NG/MF con connessione Internet**  
-  Fonte: The Hacker News, 24 Dec 2026, 16:02:30 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html>)
-
-
-<!-- Ultimo aggiornamento: 2026-12-31 13:41:04 UTC -->
+<!-- Ultimo aggiornamento: 2027-01-01 14:10:31 UTC -->
