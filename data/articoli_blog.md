@@ -2,6 +2,14 @@
 
 ## Ultimi 7 giorni
 
+- **Il nuovo kit di exploit d0wnp0ur prende di mira gli utenti iOS 27 attraverso siti Web compromessi senza interazione con l'utente**  
+  Fonte: The Hacker News, 02 Jan 2027, 01:52:58 UTC  
+  [Leggi](<https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html>)
+
+- **Blog sui calamari del venerdì: nuove informazioni sugli antenati dei calamari preistorici**  
+  Fonte: Schneier on Security, 01 Jan 2027, 22:01:41 UTC  
+  [Leggi](<https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html>)
+
 - **Il nuovo kit di exploit iOS "d0wnp0ur" prende di mira gli iPhone per rubare i cookie di sessione**  
   Fonte: BleepingComputer, 01 Jan 2027, 13:31:39 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/>)
@@ -102,7 +110,7 @@
   Fonte: BleepingComputer, 30 Dec 2026, 16:31:42 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/>)
 
-- **Gli hacker del supporto IT falso hanno spostato 44 GB di dati nel cloud in 80 minuti**  
+- **Gli hacker del falso supporto IT hanno spostato 44 GB di dati nel cloud in 80 minuti**  
   Fonte: BleepingComputer, 30 Dec 2026, 15:26:18 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/>)
 
@@ -110,7 +118,7 @@
   Fonte: The Hacker News, 30 Dec 2026, 15:18:58 UTC  
   [Leggi](<https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html>)
 
-- **Ubiquiti corregge un difetto critico di bypass dell'autenticazione nei router, gateway e firewall UniFi**  
+- **Ubiquiti corregge un difetto critico di autenticazione nei router, gateway e firewall UniFi**  
   Fonte: The Hacker News, 30 Dec 2026, 15:07:26 UTC  
   [Leggi](<https://thehackernews.com/2026/12/ubiquiti-patches-critical.html>)
 
@@ -134,7 +142,7 @@
   Fonte: BleepingComputer, 30 Dec 2026, 09:16:32 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/>)
 
-- **La nuova falla del kernel Linux di BunkerBuster consente agli aggressori di aggirare i firewall**  
+- **La nuova falla nel kernel di BunkerBuster Linux consente agli aggressori di aggirare i firewall**  
   Fonte: BleepingComputer, 30 Dec 2026, 08:14:11 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/>)
 
@@ -158,7 +166,7 @@
   Fonte: BleepingComputer, 29 Dec 2026, 20:36:45 UTC  
   [Leggi](<https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/>)
 
-- **Google conferma che gli hacker hanno rubato il codice del modello AI di Gemini 4 durante l'attacco informatico di Natale**  
+- **Google conferma che gli hacker hanno rubato il codice modello AI di Gemini 4 durante l'attacco informatico di Natale**  
   Fonte: The Hacker News, 29 Dec 2026, 16:11:48 UTC  
   [Leggi](<https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html>)
 
@@ -174,7 +182,7 @@
   Fonte: The Hacker News, 29 Dec 2026, 12:46:39 UTC  
   [Leggi](<https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html>)
 
-- **Laravel Livewire risolve un difetto critico che potrebbe consentire agli aggressori non autenticati di eseguire codice PHP**  
+- **Laravel Livewire corregge un difetto critico che potrebbe consentire agli aggressori non autenticati di eseguire codice PHP**  
   Fonte: The Hacker News, 29 Dec 2026, 12:31:15 UTC  
   [Leggi](<https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html>)
 
@@ -186,7 +194,7 @@
   Fonte: Schneier on Security, 29 Dec 2026, 12:04:28 UTC  
   [Leggi](<https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html>)
 
-- **CISA mette in guardia contro attacchi attivi che sfruttano le falle di SonicWall, Movable Type e Rocket Software**  
+- **CISA mette in guardia contro attacchi attivi che sfruttano le falle dei software SonicWall, Movable Type e Rocket**  
   Fonte: The Hacker News, 29 Dec 2026, 12:03:05 UTC  
   [Leggi](<https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html>)
 
@@ -226,7 +234,7 @@
   Fonte: The Hacker News, 28 Dec 2026, 17:00:39 UTC  
   [Leggi](<https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html>)
 
-- **L'aggressore React2Shell ruba la chiave master LiteLLM e crea una chiave virtuale con un budget di 1 milione di dollari**  
+- **L'attaccante React2Shell ruba la chiave master LiteLLM e crea una chiave virtuale con un budget di 1 milione di dollari**  
   Fonte: The Hacker News, 28 Dec 2026, 16:27:40 UTC  
   [Leggi](<https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html>)
 
@@ -238,7 +246,7 @@
   Fonte: The Hacker News, 28 Dec 2026, 16:04:50 UTC  
   [Leggi](<https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html>)
 
-- **Google vieta l'uso di Gemini per crackare la crittografia seguendo OpenAI e Anthropic**  
+- **Google vieta l'uso di Gemini per violare la crittografia seguendo OpenAI e Anthropic**  
   Fonte: The Hacker News, 28 Dec 2026, 15:47:05 UTC  
   [Leggi](<https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html>)
 
@@ -262,29 +270,9 @@
   Fonte: The Hacker News, 28 Dec 2026, 03:49:24 UTC  
   [Leggi](<https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html>)
 
-- **Vim Flaw può eseguire comandi quando gli utenti aprono un file di testo nonostante i severi controlli della Modeline**  
+- **Vim Flaw può eseguire comandi quando gli utenti aprono un file di testo nonostante i rigorosi controlli della Modeline**  
   Fonte: The Hacker News, 28 Dec 2026, 03:04:29 UTC  
   [Leggi](<https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html>)
 
-- **La violazione di Nexi espone i dati delle carte di circa 42.000 transazioni, inclusi alcuni CVV**  
-  Fonte: The Hacker News, 26 Dec 2026, 08:47:44 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html>)
 
-- **WebRTC Skimmer potrebbe aver rubato i dati delle carte di credito di oltre 32.000 clienti Supré**  
-  Fonte: The Hacker News, 26 Dec 2026, 06:46:11 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html>)
-
-- **L'operazione di frode informatica guidata dall'INTERPOL sequestra 142 milioni di dollari e identifica 5.760 sospetti**  
-  Fonte: The Hacker News, 25 Dec 2026, 22:10:54 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html>)
-
-- **Blog sui calamari del venerdì: El Nino porta più calamari giganti in California**  
-  Fonte: Schneier on Security, 25 Dec 2026, 22:01:41 UTC  
-  [Leggi](<https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html>)
-
-- **L’aggressore abusa del firewall dell’Università nella campagna WordPress che ha scansionato oltre 351.000 siti**  
-  Fonte: The Hacker News, 25 Dec 2026, 18:28:52 UTC  
-  [Leggi](<https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html>)
-
-
-<!-- Ultimo aggiornamento: 2027-01-01 14:10:31 UTC -->
+<!-- Ultimo aggiornamento: 2027-01-02 12:49:24 UTC -->
